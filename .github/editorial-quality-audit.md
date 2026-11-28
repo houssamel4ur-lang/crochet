@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **170**. Missing generated articles: **0**.
+Articles checked: **172**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -72,6 +72,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-hex-map-terrain-tiles`](https://cozyloops.site/posts/crochet-hex-map-terrain-tiles/) | 6 | yes | No automated issues found |
 | [`crochet-jellyfish-for-a-desktop-display`](https://cozyloops.site/posts/crochet-jellyfish-for-a-desktop-display/) | 6 | yes | No automated issues found |
 | [`crochet-kelp-book-nook-panel`](https://cozyloops.site/posts/crochet-kelp-book-nook-panel/) | 6 | yes | No automated issues found |
+| [`crochet-lavender-boutonniere-wrap`](https://cozyloops.site/posts/crochet-lavender-boutonniere-wrap/) | 6 | yes | No automated issues found |
 | [`crochet-lavender-sachet-cover`](https://cozyloops.site/posts/crochet-lavender-sachet-cover/) | 6 | yes | No automated issues found |
 | [`crochet-leg-warmers-free-pattern`](https://cozyloops.site/posts/crochet-leg-warmers-free-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-lithops-pebble-garden`](https://cozyloops.site/posts/crochet-lithops-pebble-garden/) | 6 | yes | No automated issues found |
@@ -101,6 +102,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-plant-hanger-beginners`](https://cozyloops.site/posts/crochet-plant-hanger-beginners/) | 3 | yes | No automated issues found |
 | [`crochet-polo-shirt-modern-pattern`](https://cozyloops.site/posts/crochet-polo-shirt-modern-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-potion-bottle-token-bag`](https://cozyloops.site/posts/crochet-potion-bottle-token-bag/) | 6 | yes | No automated issues found |
+| [`crochet-ring-pillow-corner-motifs`](https://cozyloops.site/posts/crochet-ring-pillow-corner-motifs/) | 6 | yes | No automated issues found |
 | [`crochet-rune-stone-desk-set`](https://cozyloops.site/posts/crochet-rune-stone-desk-set/) | 6 | yes | No automated issues found |
 | [`crochet-scrunchies-set-of-three`](https://cozyloops.site/posts/crochet-scrunchies-set-of-three/) | 3 | yes | No automated issues found |
 | [`crochet-sea-urchin-desk-ornament`](https://cozyloops.site/posts/crochet-sea-urchin-desk-ornament/) | 6 | yes | No automated issues found |
