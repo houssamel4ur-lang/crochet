@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **175**. Missing generated articles: **0**.
+Articles checked: **176**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -28,6 +28,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-baby-animal-hats-bear-bunny-frog-guide`](https://cozyloops.site/posts/crochet-baby-animal-hats-bear-bunny-frog-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-baby-booties-sizing-sole-guide`](https://cozyloops.site/posts/crochet-baby-booties-sizing-sole-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-balaclava-hood-beginner-pattern`](https://cozyloops.site/posts/crochet-balaclava-hood-beginner-pattern/) | 3 | yes | No automated issues found |
+| [`crochet-bouquet-memory-wrap`](https://cozyloops.site/posts/crochet-bouquet-memory-wrap/) | 6 | yes | No automated issues found |
 | [`crochet-bow-keychain-free-pattern`](https://cozyloops.site/posts/crochet-bow-keychain-free-pattern/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-bucket-hat-daisies`](https://cozyloops.site/posts/crochet-bucket-hat-daisies/) | 3 | yes | No automated issues found |
 | [`crochet-bucket-hat-for-beginners`](https://cozyloops.site/posts/crochet-bucket-hat-for-beginners/) | 3 | yes | No automated issues found |
