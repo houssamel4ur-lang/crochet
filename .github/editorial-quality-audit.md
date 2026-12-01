@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **176**. Missing generated articles: **0**.
+Articles checked: **178**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -36,6 +36,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-bustier-top-pattern`](https://cozyloops.site/posts/crochet-bustier-top-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-butterfly-ornament-wing-guide`](https://cozyloops.site/posts/crochet-butterfly-ornament-wing-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-candle-covers-mantel-pattern`](https://cozyloops.site/posts/crochet-candle-covers-mantel-pattern/) | 3 | yes | No automated issues found |
+| [`crochet-champagne-glass-name-charms`](https://cozyloops.site/posts/crochet-champagne-glass-name-charms/) | 6 | yes | No automated issues found |
 | [`crochet-christmas-tree-skirt-granny-stripes`](https://cozyloops.site/posts/crochet-christmas-tree-skirt-granny-stripes/) | 3 | yes | No automated issues found |
 | [`crochet-christmas-wreath-poinsettia-pattern`](https://cozyloops.site/posts/crochet-christmas-wreath-poinsettia-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-clam-shell-ring-presentation-pad`](https://cozyloops.site/posts/crochet-clam-shell-ring-presentation-pad/) | 6 | yes | No automated issues found |
@@ -127,6 +128,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-tulip-bouquet-stems-guide`](https://cozyloops.site/posts/crochet-tulip-bouquet-stems-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-vow-book-corner-sleeves`](https://cozyloops.site/posts/crochet-vow-book-corner-sleeves/) | 6 | yes | No automated issues found |
 | [`crochet-wedding-favor-lavender-pouches`](https://cozyloops.site/posts/crochet-wedding-favor-lavender-pouches/) | 6 | yes | No automated issues found |
+| [`crochet-wedding-guestbook-pen-rosette`](https://cozyloops.site/posts/crochet-wedding-guestbook-pen-rosette/) | 6 | yes | No automated issues found |
 | [`crochet-woodland-log-pencil-rest`](https://cozyloops.site/posts/crochet-woodland-log-pencil-rest/) | 6 | yes | No automated issues found |
 | [`daisy-granny-square-blanket-guide`](https://cozyloops.site/posts/daisy-granny-square-blanket-guide/) | 3 | yes | No automated issues found |
 | [`easy-crochet-beanie-pattern`](https://cozyloops.site/posts/easy-crochet-beanie-pattern/) | 3 | yes | No automated issues found |
