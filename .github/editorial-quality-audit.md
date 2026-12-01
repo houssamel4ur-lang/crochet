@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **178**. Missing generated articles: **0**.
+Articles checked: **181**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -68,12 +68,14 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-fox-face-cupboard-sachet-cover`](https://cozyloops.site/posts/crochet-fox-face-cupboard-sachet-cover/) | 6 | yes | No automated issues found |
 | [`crochet-gift-tags-mini-motifs-pattern`](https://cozyloops.site/posts/crochet-gift-tags-mini-motifs-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-granny-square-vest-and-striped-summer-top`](https://cozyloops.site/posts/crochet-granny-square-vest-and-striped-summer-top/) | 3 | yes | No automated issues found |
+| [`crochet-guitar-pick-envelope`](https://cozyloops.site/posts/crochet-guitar-pick-envelope/) | 6 | yes | No automated issues found |
 | [`crochet-hanging-pea-vine-shelf-ornament`](https://cozyloops.site/posts/crochet-hanging-pea-vine-shelf-ornament/) | 6 | yes | No automated issues found |
 | [`crochet-headscarf-lace-edge-pattern`](https://cozyloops.site/posts/crochet-headscarf-lace-edge-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-hedgehog-desk-pincushion`](https://cozyloops.site/posts/crochet-hedgehog-desk-pincushion/) | 6 | yes | No automated issues found |
 | [`crochet-hex-map-terrain-tiles`](https://cozyloops.site/posts/crochet-hex-map-terrain-tiles/) | 6 | yes | No automated issues found |
 | [`crochet-jellyfish-for-a-desktop-display`](https://cozyloops.site/posts/crochet-jellyfish-for-a-desktop-display/) | 6 | yes | No automated issues found |
 | [`crochet-kelp-book-nook-panel`](https://cozyloops.site/posts/crochet-kelp-book-nook-panel/) | 6 | yes | No automated issues found |
+| [`crochet-lace-look-cake-table-bunting`](https://cozyloops.site/posts/crochet-lace-look-cake-table-bunting/) | 6 | yes | No automated issues found |
 | [`crochet-lavender-boutonniere-wrap`](https://cozyloops.site/posts/crochet-lavender-boutonniere-wrap/) | 6 | yes | No automated issues found |
 | [`crochet-lavender-sachet-cover`](https://cozyloops.site/posts/crochet-lavender-sachet-cover/) | 6 | yes | No automated issues found |
 | [`crochet-leg-warmers-free-pattern`](https://cozyloops.site/posts/crochet-leg-warmers-free-pattern/) | 3 | yes | No automated issues found |
@@ -126,6 +128,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-treasure-chest-token-mat`](https://cozyloops.site/posts/crochet-treasure-chest-token-mat/) | 6 | yes | No automated issues found |
 | [`crochet-triangle-shawl-lace-kerchief`](https://cozyloops.site/posts/crochet-triangle-shawl-lace-kerchief/) | 3 | yes | No automated issues found |
 | [`crochet-tulip-bouquet-stems-guide`](https://cozyloops.site/posts/crochet-tulip-bouquet-stems-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
+| [`crochet-vinyl-record-mug-mat`](https://cozyloops.site/posts/crochet-vinyl-record-mug-mat/) | 6 | yes | No automated issues found |
 | [`crochet-vow-book-corner-sleeves`](https://cozyloops.site/posts/crochet-vow-book-corner-sleeves/) | 6 | yes | No automated issues found |
 | [`crochet-wedding-favor-lavender-pouches`](https://cozyloops.site/posts/crochet-wedding-favor-lavender-pouches/) | 6 | yes | No automated issues found |
 | [`crochet-wedding-guestbook-pen-rosette`](https://cozyloops.site/posts/crochet-wedding-guestbook-pen-rosette/) | 6 | yes | No automated issues found |
