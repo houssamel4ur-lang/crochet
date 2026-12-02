@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **181**. Missing generated articles: **0**.
+Articles checked: **183**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -35,6 +35,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-burgundy-peplum-and-pink-lace-crop-top`](https://cozyloops.site/posts/crochet-burgundy-peplum-and-pink-lace-crop-top/) | 3 | yes | No automated issues found |
 | [`crochet-bustier-top-pattern`](https://cozyloops.site/posts/crochet-bustier-top-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-butterfly-ornament-wing-guide`](https://cozyloops.site/posts/crochet-butterfly-ornament-wing-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
+| [`crochet-camera-lens-cap-pocket`](https://cozyloops.site/posts/crochet-camera-lens-cap-pocket/) | 6 | yes | No automated issues found |
 | [`crochet-candle-covers-mantel-pattern`](https://cozyloops.site/posts/crochet-candle-covers-mantel-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-champagne-glass-name-charms`](https://cozyloops.site/posts/crochet-champagne-glass-name-charms/) | 6 | yes | No automated issues found |
 | [`crochet-christmas-tree-skirt-granny-stripes`](https://cozyloops.site/posts/crochet-christmas-tree-skirt-granny-stripes/) | 3 | yes | No automated issues found |
@@ -102,6 +103,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-patterns-for-beginners-guide`](https://cozyloops.site/posts/crochet-patterns-for-beginners-guide/) | 4 | yes | No automated issues found |
 | [`crochet-penguin-ornament-free-pattern`](https://cozyloops.site/posts/crochet-penguin-ornament-free-pattern/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-phone-pouch-crossbody-size-guide`](https://cozyloops.site/posts/crochet-phone-pouch-crossbody-size-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
+| [`crochet-piano-key-bookmark`](https://cozyloops.site/posts/crochet-piano-key-bookmark/) | 6 | yes | No automated issues found |
 | [`crochet-pinecone-shelf-ornament`](https://cozyloops.site/posts/crochet-pinecone-shelf-ornament/) | 6 | yes | No automated issues found |
 | [`crochet-place-setting-ribbon-roses`](https://cozyloops.site/posts/crochet-place-setting-ribbon-roses/) | 6 | yes | No automated issues found |
 | [`crochet-plant-hanger-beginners`](https://cozyloops.site/posts/crochet-plant-hanger-beginners/) | 3 | yes | No automated issues found |
