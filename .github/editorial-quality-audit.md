@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **183**. Missing generated articles: **0**.
+Articles checked: **187**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -25,6 +25,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`chunky-ribbed-crochet-scarf-pattern`](https://cozyloops.site/posts/chunky-ribbed-crochet-scarf-pattern/) | 3 | yes | No automated issues found |
 | [`coffee-cup-cozy-button-crochet`](https://cozyloops.site/posts/coffee-cup-cozy-button-crochet/) | 3 | yes | No automated issues found |
 | [`crochet-aloe-inspired-windowsill-plant`](https://cozyloops.site/posts/crochet-aloe-inspired-windowsill-plant/) | 6 | yes | No automated issues found |
+| [`crochet-artist-paintbrush-roll`](https://cozyloops.site/posts/crochet-artist-paintbrush-roll/) | 6 | yes | No automated issues found |
 | [`crochet-baby-animal-hats-bear-bunny-frog-guide`](https://cozyloops.site/posts/crochet-baby-animal-hats-bear-bunny-frog-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-baby-booties-sizing-sole-guide`](https://cozyloops.site/posts/crochet-baby-booties-sizing-sole-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-balaclava-hood-beginner-pattern`](https://cozyloops.site/posts/crochet-balaclava-hood-beginner-pattern/) | 3 | yes | No automated issues found |
@@ -67,6 +68,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-flower-coasters-free-pattern`](https://cozyloops.site/posts/crochet-flower-coasters-free-pattern/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-flower-keychains-scrap-yarn-guide`](https://cozyloops.site/posts/crochet-flower-keychains-scrap-yarn-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-fox-face-cupboard-sachet-cover`](https://cozyloops.site/posts/crochet-fox-face-cupboard-sachet-cover/) | 6 | yes | No automated issues found |
+| [`crochet-gardener-seed-packet-wallet`](https://cozyloops.site/posts/crochet-gardener-seed-packet-wallet/) | 6 | yes | No automated issues found |
 | [`crochet-gift-tags-mini-motifs-pattern`](https://cozyloops.site/posts/crochet-gift-tags-mini-motifs-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-granny-square-vest-and-striped-summer-top`](https://cozyloops.site/posts/crochet-granny-square-vest-and-striped-summer-top/) | 3 | yes | No automated issues found |
 | [`crochet-guitar-pick-envelope`](https://cozyloops.site/posts/crochet-guitar-pick-envelope/) | 6 | yes | No automated issues found |
@@ -76,6 +78,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-hex-map-terrain-tiles`](https://cozyloops.site/posts/crochet-hex-map-terrain-tiles/) | 6 | yes | No automated issues found |
 | [`crochet-jellyfish-for-a-desktop-display`](https://cozyloops.site/posts/crochet-jellyfish-for-a-desktop-display/) | 6 | yes | No automated issues found |
 | [`crochet-kelp-book-nook-panel`](https://cozyloops.site/posts/crochet-kelp-book-nook-panel/) | 6 | yes | No automated issues found |
+| [`crochet-knitter-stitch-marker-mat`](https://cozyloops.site/posts/crochet-knitter-stitch-marker-mat/) | 6 | yes | No automated issues found |
 | [`crochet-lace-look-cake-table-bunting`](https://cozyloops.site/posts/crochet-lace-look-cake-table-bunting/) | 6 | yes | No automated issues found |
 | [`crochet-lavender-boutonniere-wrap`](https://cozyloops.site/posts/crochet-lavender-boutonniere-wrap/) | 6 | yes | No automated issues found |
 | [`crochet-lavender-sachet-cover`](https://cozyloops.site/posts/crochet-lavender-sachet-cover/) | 6 | yes | No automated issues found |
@@ -87,6 +90,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-mini-berry-pie`](https://cozyloops.site/posts/crochet-mini-berry-pie/) | 6 | yes | No automated issues found |
 | [`crochet-mini-cinnamon-roll-display`](https://cozyloops.site/posts/crochet-mini-cinnamon-roll-display/) | 6 | yes | No automated issues found |
 | [`crochet-mini-citrus-tart`](https://cozyloops.site/posts/crochet-mini-citrus-tart/) | 6 | yes | No automated issues found |
+| [`crochet-mini-easel-canvas-ornament`](https://cozyloops.site/posts/crochet-mini-easel-canvas-ornament/) | 6 | yes | No automated issues found |
 | [`crochet-mini-ice-cream-cone-brooch`](https://cozyloops.site/posts/crochet-mini-ice-cream-cone-brooch/) | 6 | yes | No automated issues found |
 | [`crochet-mini-pretzel-ornament`](https://cozyloops.site/posts/crochet-mini-pretzel-ornament/) | 6 | yes | No automated issues found |
 | [`crochet-mini-pumpkin-soup-bowl`](https://cozyloops.site/posts/crochet-mini-pumpkin-soup-bowl/) | 6 | yes | No automated issues found |
