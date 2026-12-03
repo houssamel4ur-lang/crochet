@@ -244,7 +244,17 @@ class SiteQualityTests(unittest.TestCase):
         self.assertFalse((ROOT / "content/original_articles.json").exists())
         self.assertTrue(retired.isdisjoint(self.manifest))
         for slug in retired:
-            self.assertFalse((ROOT / "posts" / slug / "index.html").exists())
+            page = ROOT / "posts" / slug / "index.html"
+            if slug == "choosing-crochet-yarn" and page.exists():
+                # Allowed ONLY as a redirect page (Dec 2026 404 fix): it must
+                # not be a restored article — meta refresh + canonical to the
+                # beginners guide, and the slug stays out of the manifest.
+                redirect = page.read_text(encoding="utf-8")
+                self.assertIn('http-equiv="refresh"', redirect)
+                self.assertIn("posts/crochet-patterns-for-beginners-guide/", redirect)
+                self.assertNotIn("<h1", redirect)
+                continue
+            self.assertFalse(page.exists())
         self.assertNotIn("Import 6 Original Posts", self.admin)
         self.assertIn("removedStarterSlugs", self.home)
         self.assertIn("REMOVED_STARTER_SLUGS", (ROOT / "scripts/build_seo.py").read_text(encoding="utf-8"))
