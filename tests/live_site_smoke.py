@@ -88,7 +88,7 @@ class LiveSiteTests(unittest.TestCase):
         tags = Tags()
         tags.feed(self.admin)
         self.assertTrue(any("noindex" in item for item in tags.meta_robots))
-        self.assertIn('id="login"', self.admin)
+        self.assertIn('id="login-form"', self.admin)
 
     def test_sitemap_matches_live_article_manifest(self):
         root = ET.fromstring(self.sitemap_text)
@@ -146,6 +146,7 @@ class LiveSiteTests(unittest.TestCase):
                     self.assertIn(split.scheme, ("https",), "Insecure article link: " + absolute)
                     if split.hostname == EXPECTED_HOST:
                         self.assertTrue(split.path == "/" or split.path.startswith("/posts/")
+                                        or split.path.startswith("/authors/")
                                         or split.path in {"/about/", "/contact/", "/privacy-policy/", "/terms/",
                                                           "/disclosure/", "/cookie-policy/", "/sitemap/", "/sitemap.xml"},
                                         "Unexpected site route: " + absolute)
