@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **188**. Missing generated articles: **0**.
+Articles checked: **190**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -114,6 +114,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-plant-hanger-beginners`](https://cozyloops.site/posts/crochet-plant-hanger-beginners/) | 3 | yes | No automated issues found |
 | [`crochet-polo-shirt-modern-pattern`](https://cozyloops.site/posts/crochet-polo-shirt-modern-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-potion-bottle-token-bag`](https://cozyloops.site/posts/crochet-potion-bottle-token-bag/) | 6 | yes | No automated issues found |
+| [`crochet-retro-cassette-desk-patch`](https://cozyloops.site/posts/crochet-retro-cassette-desk-patch/) | 6 | yes | No automated issues found |
 | [`crochet-ring-pillow-corner-motifs`](https://cozyloops.site/posts/crochet-ring-pillow-corner-motifs/) | 6 | yes | No automated issues found |
 | [`crochet-rune-stone-desk-set`](https://cozyloops.site/posts/crochet-rune-stone-desk-set/) | 6 | yes | No automated issues found |
 | [`crochet-scrunchies-set-of-three`](https://cozyloops.site/posts/crochet-scrunchies-set-of-three/) | 3 | yes | No automated issues found |
@@ -132,6 +133,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-toadstool-needle-book-cover`](https://cozyloops.site/posts/crochet-toadstool-needle-book-cover/) | 6 | yes | No automated issues found |
 | [`crochet-top-and-skirt-sets`](https://cozyloops.site/posts/crochet-top-and-skirt-sets/) | 3 | yes | No automated issues found |
 | [`crochet-tops-with-floral-headpieces`](https://cozyloops.site/posts/crochet-tops-with-floral-headpieces/) | 3 | yes | No automated issues found |
+| [`crochet-traveler-luggage-handle-wrap`](https://cozyloops.site/posts/crochet-traveler-luggage-handle-wrap/) | 6 | yes | No automated issues found |
 | [`crochet-treasure-chest-token-mat`](https://cozyloops.site/posts/crochet-treasure-chest-token-mat/) | 6 | yes | No automated issues found |
 | [`crochet-triangle-shawl-lace-kerchief`](https://cozyloops.site/posts/crochet-triangle-shawl-lace-kerchief/) | 3 | yes | No automated issues found |
 | [`crochet-tulip-bouquet-stems-guide`](https://cozyloops.site/posts/crochet-tulip-bouquet-stems-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
