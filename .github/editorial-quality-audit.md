@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **190**. Missing generated articles: **0**.
+Articles checked: **191**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -40,6 +40,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-camera-lens-cap-pocket`](https://cozyloops.site/posts/crochet-camera-lens-cap-pocket/) | 6 | yes | No automated issues found |
 | [`crochet-candle-covers-mantel-pattern`](https://cozyloops.site/posts/crochet-candle-covers-mantel-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-champagne-glass-name-charms`](https://cozyloops.site/posts/crochet-champagne-glass-name-charms/) | 6 | yes | No automated issues found |
+| [`crochet-checkerboard-headband-panel`](https://cozyloops.site/posts/crochet-checkerboard-headband-panel/) | 6 | yes | No automated issues found |
 | [`crochet-christmas-tree-skirt-granny-stripes`](https://cozyloops.site/posts/crochet-christmas-tree-skirt-granny-stripes/) | 3 | yes | No automated issues found |
 | [`crochet-christmas-wreath-poinsettia-pattern`](https://cozyloops.site/posts/crochet-christmas-wreath-poinsettia-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-clam-shell-ring-presentation-pad`](https://cozyloops.site/posts/crochet-clam-shell-ring-presentation-pad/) | 6 | yes | No automated issues found |
