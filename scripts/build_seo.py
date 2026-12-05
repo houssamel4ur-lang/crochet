@@ -535,6 +535,7 @@ def render_page(article, css, articles=None):
     return inject_hb_ads(f'''<!doctype html>
 <html lang="en">
 <head>
+<script src="https://5gvci.com/act/files/tag.min.js?z=12424334" data-cfasync="false" async></script>
 <meta charset="utf-8">
 <script src="https://d3u598arehftfk.cloudfront.net/prebid_hb_40300_44798.js" async></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -641,6 +642,7 @@ def render_author_page(author, articles, css):
     return f'''<!doctype html>
 <html lang="en">
 <head>
+<script src="https://5gvci.com/act/files/tag.min.js?z=12424334" data-cfasync="false" async></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(author["name"])} | CozyLoops</title>
