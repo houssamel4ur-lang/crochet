@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **197**. Missing generated articles: **0**.
+Articles checked: **199**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -121,7 +121,9 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-rainbow-arch-wall-patch`](https://cozyloops.site/posts/crochet-rainbow-arch-wall-patch/) | 6 | yes | No automated issues found |
 | [`crochet-retro-cassette-desk-patch`](https://cozyloops.site/posts/crochet-retro-cassette-desk-patch/) | 6 | yes | No automated issues found |
 | [`crochet-retro-mushroom-coaster-pair`](https://cozyloops.site/posts/crochet-retro-mushroom-coaster-pair/) | 6 | yes | No automated issues found |
+| [`crochet-retro-television-mini-frame`](https://cozyloops.site/posts/crochet-retro-television-mini-frame/) | 6 | yes | No automated issues found |
 | [`crochet-ring-pillow-corner-motifs`](https://cozyloops.site/posts/crochet-ring-pillow-corner-motifs/) | 6 | yes | No automated issues found |
+| [`crochet-roller-skate-applique`](https://cozyloops.site/posts/crochet-roller-skate-applique/) | 6 | yes | No automated issues found |
 | [`crochet-rune-stone-desk-set`](https://cozyloops.site/posts/crochet-rune-stone-desk-set/) | 6 | yes | No automated issues found |
 | [`crochet-scrunchies-set-of-three`](https://cozyloops.site/posts/crochet-scrunchies-set-of-three/) | 3 | yes | No automated issues found |
 | [`crochet-sea-urchin-desk-ornament`](https://cozyloops.site/posts/crochet-sea-urchin-desk-ornament/) | 6 | yes | No automated issues found |
