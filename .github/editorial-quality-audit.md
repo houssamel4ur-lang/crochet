@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **199**. Missing generated articles: **0**.
+Articles checked: **201**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -26,6 +26,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`coffee-cup-cozy-button-crochet`](https://cozyloops.site/posts/coffee-cup-cozy-button-crochet/) | 3 | yes | No automated issues found |
 | [`crochet-aloe-inspired-windowsill-plant`](https://cozyloops.site/posts/crochet-aloe-inspired-windowsill-plant/) | 6 | yes | No automated issues found |
 | [`crochet-artist-paintbrush-roll`](https://cozyloops.site/posts/crochet-artist-paintbrush-roll/) | 6 | yes | No automated issues found |
+| [`crochet-autumn-maple-inspired-leaf-garland`](https://cozyloops.site/posts/crochet-autumn-maple-inspired-leaf-garland/) | 6 | yes | No automated issues found |
 | [`crochet-baby-animal-hats-bear-bunny-frog-guide`](https://cozyloops.site/posts/crochet-baby-animal-hats-bear-bunny-frog-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-baby-booties-sizing-sole-guide`](https://cozyloops.site/posts/crochet-baby-booties-sizing-sole-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-baker-recipe-card-sleeve`](https://cozyloops.site/posts/crochet-baker-recipe-card-sleeve/) | 6 | yes | No automated issues found |
@@ -131,6 +132,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-skirt-patterns`](https://cozyloops.site/posts/crochet-skirt-patterns/) | 3 | yes | No automated issues found |
 | [`crochet-smiley-flower-bag-patch`](https://cozyloops.site/posts/crochet-smiley-flower-bag-patch/) | 6 | yes | No automated issues found |
 | [`crochet-snail-tape-measure-cover`](https://cozyloops.site/posts/crochet-snail-tape-measure-cover/) | 6 | yes | No automated issues found |
+| [`crochet-snowdrop-winter-place-setting-sprig`](https://cozyloops.site/posts/crochet-snowdrop-winter-place-setting-sprig/) | 6 | yes | No automated issues found |
 | [`crochet-snowman-amigurumi-scarf-top-hat`](https://cozyloops.site/posts/crochet-snowman-amigurumi-scarf-top-hat/) | 3 | yes | No automated issues found |
 | [`crochet-spell-scroll-pencil-wrap`](https://cozyloops.site/posts/crochet-spell-scroll-pencil-wrap/) | 6 | yes | No automated issues found |
 | [`crochet-star-garland-mantel-pattern`](https://cozyloops.site/posts/crochet-star-garland-mantel-pattern/) | 3 | yes | No automated issues found |
