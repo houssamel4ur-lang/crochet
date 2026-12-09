@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **201**. Missing generated articles: **0**.
+Articles checked: **202**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -152,6 +152,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-vow-book-corner-sleeves`](https://cozyloops.site/posts/crochet-vow-book-corner-sleeves/) | 6 | yes | No automated issues found |
 | [`crochet-wedding-favor-lavender-pouches`](https://cozyloops.site/posts/crochet-wedding-favor-lavender-pouches/) | 6 | yes | No automated issues found |
 | [`crochet-wedding-guestbook-pen-rosette`](https://cozyloops.site/posts/crochet-wedding-guestbook-pen-rosette/) | 6 | yes | No automated issues found |
+| [`crochet-winter-mitten-gift-tags`](https://cozyloops.site/posts/crochet-winter-mitten-gift-tags/) | 6 | yes | No automated issues found |
 | [`crochet-woodland-log-pencil-rest`](https://cozyloops.site/posts/crochet-woodland-log-pencil-rest/) | 6 | yes | No automated issues found |
 | [`daisy-granny-square-blanket-guide`](https://cozyloops.site/posts/daisy-granny-square-blanket-guide/) | 3 | yes | No automated issues found |
 | [`easy-crochet-beanie-pattern`](https://cozyloops.site/posts/easy-crochet-beanie-pattern/) | 3 | yes | No automated issues found |
