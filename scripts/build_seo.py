@@ -718,18 +718,31 @@ def main():
     approved_removals = json.loads(approval_file.read_text(encoding="utf-8")) if approval_file.exists() else []
     current = [item["slug"] for item in articles]
     protect_published_urls(previous, current, approved_removals)
-    sitemap = [BASE] + [BASE + section + "/" for section in ("about", "contact", "privacy-policy", "terms", "disclosure", "cookie-policy", "sitemap")]
+    def sitemap_date(value):
+        """Real CMS date as YYYY-MM-DD, or '' when absent/invalid. Never invent a date."""
+        if not value:
+            return ""
+        try:
+            return datetime.fromisoformat(str(value).replace("Z", "+00:00")).date().isoformat()
+        except (TypeError, ValueError):
+            return ""
+
+    sitemap = [(BASE, "")]
+    sitemap += [(BASE + section + "/", "") for section in ("about", "contact", "privacy-policy", "terms", "disclosure", "cookie-policy", "sitemap")]
     for item in articles:
         slug = item["slug"]
         page_dir = output_root / slug
         page_dir.mkdir(parents=True, exist_ok=True)
         (page_dir / "index.html").write_text(render_page(item, css, articles), encoding="utf-8")
-        sitemap.append(BASE + "posts/" + slug + "/")
+        lastmod = sitemap_date(item.get("updated_at") or item.get("published_at") or item.get("created_at"))
+        sitemap.append((BASE + "posts/" + slug + "/", lastmod))
     for author in AUTHORS:
         author_dir = ROOT / "authors" / author["slug"]
         author_dir.mkdir(parents=True, exist_ok=True)
         (author_dir / "index.html").write_text(render_author_page(author, articles, css), encoding="utf-8")
-        sitemap.append(author["url"])
+        author_items = [a for a in articles if resolve_author(a)["slug"] == author["slug"]]
+        author_lastmod = max((sitemap_date(a.get("updated_at") or a.get("published_at") or a.get("created_at")) for a in author_items), default="")
+        sitemap.append((author["url"], author_lastmod))
     for slug in previous:
         if isinstance(slug, str) and SLUG.fullmatch(slug) and slug not in current:
             old = output_root / slug / "index.html"
@@ -741,7 +754,11 @@ def main():
     if legacy_manifest.exists():
         legacy_manifest.unlink()
     xml = '<?xml version="1.0" encoding="utf-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    xml += "".join("  <url><loc>" + esc(url) + "</loc></url>\n" for url in sitemap)
+    for url, lastmod in sitemap:
+        xml += "  <url><loc>" + esc(url) + "</loc>"
+        if lastmod:
+            xml += "<lastmod>" + lastmod + "</lastmod>"
+        xml += "</url>\n"
     xml += "</urlset>\n"
     (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
     # Keep human-readable sitemap in sync with real published catalog titles/URLs.
@@ -763,6 +780,25 @@ def main():
             lambda _: updated_list, current_markup, count=1, flags=re.S
         )
         html_sitemap.write_text(current_markup, encoding="utf-8")
+    # Homepage: real article links in the raw HTML (inside <noscript>), so
+    # crawlers that do not run JavaScript can discover every article.
+    # Same marker pattern as the human sitemap page.
+    home_path = ROOT / "index.html"
+    home_markup = home_path.read_text(encoding="utf-8")
+    home_start, home_end = "<!-- cozy-homepage-article-links:start -->", "<!-- cozy-homepage-article-links:end -->"
+    if home_start not in home_markup or home_end not in home_markup:
+        raise RuntimeError("Homepage article-link markers missing")
+    home_entries = "".join(
+        '<li><a href="' + BASE + 'posts/' + quote(item["slug"]) + '/">' +
+        esc(item["title"]) + '</a></li>' for item in articles
+    )
+    home_updated = (home_start + '<nav aria-label="All crochet articles"><ol>' + home_entries +
+                    '</ol></nav>' + home_end)
+    home_markup = re.sub(
+        re.escape(home_start) + r".*?" + re.escape(home_end),
+        lambda _: home_updated, home_markup, count=1, flags=re.S
+    )
+    home_path.write_text(home_markup, encoding="utf-8")
     from security_policy import main as apply_security_policy
     apply_security_policy()
     print(f"Generated {len(current)} SEO article pages and sitemap entries")
