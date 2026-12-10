@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **205**. Missing generated articles: **0**.
+Articles checked: **211**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -40,6 +40,9 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-butterfly-ornament-wing-guide`](https://cozyloops.site/posts/crochet-butterfly-ornament-wing-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-camera-lens-cap-pocket`](https://cozyloops.site/posts/crochet-camera-lens-cap-pocket/) | 6 | yes | No automated issues found |
 | [`crochet-candle-covers-mantel-pattern`](https://cozyloops.site/posts/crochet-candle-covers-mantel-pattern/) | 3 | yes | No automated issues found |
+| [`crochet-car-coasters`](https://cozyloops.site/posts/crochet-car-coasters/) | 4 | yes | Broken internal article link |
+| [`crochet-car-keychain`](https://cozyloops.site/posts/crochet-car-keychain/) | 4 | yes | Broken internal article link |
+| [`crochet-car-mirror-hanging-plant`](https://cozyloops.site/posts/crochet-car-mirror-hanging-plant/) | 4 | yes | Broken internal article link |
 | [`crochet-champagne-glass-name-charms`](https://cozyloops.site/posts/crochet-champagne-glass-name-charms/) | 6 | yes | No automated issues found |
 | [`crochet-checkerboard-headband-panel`](https://cozyloops.site/posts/crochet-checkerboard-headband-panel/) | 6 | yes | No automated issues found |
 | [`crochet-christmas-tree-skirt-granny-stripes`](https://cozyloops.site/posts/crochet-christmas-tree-skirt-granny-stripes/) | 3 | yes | No automated issues found |
@@ -71,6 +74,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-fan-palm-for-a-bookshelf`](https://cozyloops.site/posts/crochet-fan-palm-for-a-bookshelf/) | 6 | yes | No automated issues found |
 | [`crochet-fern-frond-bookmark`](https://cozyloops.site/posts/crochet-fern-frond-bookmark/) | 6 | yes | No automated issues found |
 | [`crochet-firefly-jar-cover-for-an-led-display`](https://cozyloops.site/posts/crochet-firefly-jar-cover-for-an-led-display/) | 6 | yes | No automated issues found |
+| [`crochet-flower-car-vent-clip`](https://cozyloops.site/posts/crochet-flower-car-vent-clip/) | 4 | yes | Broken internal article link |
 | [`crochet-flower-coasters-free-pattern`](https://cozyloops.site/posts/crochet-flower-coasters-free-pattern/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-flower-keychains-scrap-yarn-guide`](https://cozyloops.site/posts/crochet-flower-keychains-scrap-yarn-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-fox-face-cupboard-sachet-cover`](https://cozyloops.site/posts/crochet-fox-face-cupboard-sachet-cover/) | 6 | yes | No automated issues found |
@@ -130,6 +134,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-scrunchies-set-of-three`](https://cozyloops.site/posts/crochet-scrunchies-set-of-three/) | 3 | yes | No automated issues found |
 | [`crochet-sea-urchin-desk-ornament`](https://cozyloops.site/posts/crochet-sea-urchin-desk-ornament/) | 6 | yes | No automated issues found |
 | [`crochet-seahorse-silhouette-wall-pennant`](https://cozyloops.site/posts/crochet-seahorse-silhouette-wall-pennant/) | 6 | yes | No automated issues found |
+| [`crochet-seatbelt-cover`](https://cozyloops.site/posts/crochet-seatbelt-cover/) | 4 | yes | Broken internal article link |
 | [`crochet-skirt-patterns`](https://cozyloops.site/posts/crochet-skirt-patterns/) | 3 | yes | No automated issues found |
 | [`crochet-smiley-flower-bag-patch`](https://cozyloops.site/posts/crochet-smiley-flower-bag-patch/) | 6 | yes | No automated issues found |
 | [`crochet-snail-tape-measure-cover`](https://cozyloops.site/posts/crochet-snail-tape-measure-cover/) | 6 | yes | No automated issues found |
@@ -138,6 +143,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-spell-scroll-pencil-wrap`](https://cozyloops.site/posts/crochet-spell-scroll-pencil-wrap/) | 6 | yes | No automated issues found |
 | [`crochet-spring-bird-nest-display`](https://cozyloops.site/posts/crochet-spring-bird-nest-display/) | 6 | yes | No automated issues found |
 | [`crochet-star-garland-mantel-pattern`](https://cozyloops.site/posts/crochet-star-garland-mantel-pattern/) | 3 | yes | No automated issues found |
+| [`crochet-steering-wheel-cover`](https://cozyloops.site/posts/crochet-steering-wheel-cover/) | 4 | yes | Broken internal article link |
 | [`crochet-strawberry-crossbody-bag-guide`](https://cozyloops.site/posts/crochet-strawberry-crossbody-bag-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-string-of-hearts-desk-planter`](https://cozyloops.site/posts/crochet-string-of-hearts-desk-planter/) | 6 | yes | No automated issues found |
 | [`crochet-summer-lemon-bunting-motifs`](https://cozyloops.site/posts/crochet-summer-lemon-bunting-motifs/) | 6 | yes | No automated issues found |
@@ -216,6 +222,7 @@ Articles with AI/editorial illustration provenance: **18**.
 
 ## Automated findings
 
+- **6** article(s): Broken internal article link
 - **18** article(s): Concept imagery: replace with real source photo before claiming a tested pattern
 - **15** article(s): Contact-sheet crop: higher-resolution original needed
 
