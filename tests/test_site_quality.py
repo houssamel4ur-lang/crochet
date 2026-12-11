@@ -78,6 +78,23 @@ class SiteQualityTests(unittest.TestCase):
             content = (ROOT / 'posts' / slug / 'index.html').read_text(encoding='utf-8')
             self.assertIn(provider, content)
 
+    def test_adsense_script_in_home_and_article_builder(self):
+        """AdSense verification/auto-ads code (ca-pub-4715898995563055) stays in <head>.
+
+        Article pages inherit it from the builder on the next SEO rebuild,
+        so only the homepage and the builder are checked here.
+        """
+        adsense = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/'
+                   'adsbygoogle.js?client=ca-pub-4715898995563055" '
+                   'crossorigin="anonymous"></script>')
+        for name, content in [
+            ('homepage', self.home),
+            ('SEO article builder', (ROOT / 'scripts/build_seo.py').read_text(encoding='utf-8')),
+        ]:
+            with self.subTest(page=name):
+                self.assertIn(adsense, content)
+                self.assertEqual(content.count('adsbygoogle.js'), 1)
+
     def test_advertising_provider_choices_exist_where_cmp_is_loaded(self):
         self.assertIn('id="ad-privacy"', self.home)
         self.assertIn('id="ad-consent-settings"', self.home)

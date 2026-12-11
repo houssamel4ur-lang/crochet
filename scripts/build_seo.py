@@ -537,6 +537,7 @@ def render_page(article, css, articles=None):
 <head>
 <meta charset="utf-8">
 <script src="https://d3u598arehftfk.cloudfront.net/prebid_hb_40300_44798.js" async></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4715898995563055" crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
