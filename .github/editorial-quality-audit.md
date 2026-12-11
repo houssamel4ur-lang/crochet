@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **213**. Missing generated articles: **0**.
+Articles checked: **217**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -44,6 +44,8 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-car-keychain`](https://cozyloops.site/posts/crochet-car-keychain/) | 4 | yes | Broken internal article link |
 | [`crochet-car-mirror-hanging-plant`](https://cozyloops.site/posts/crochet-car-mirror-hanging-plant/) | 4 | yes | Broken internal article link |
 | [`crochet-car-seat-cover`](https://cozyloops.site/posts/crochet-car-seat-cover/) | 5 | yes | Broken internal article link |
+| [`crochet-car-seat-organizer`](https://cozyloops.site/posts/crochet-car-seat-organizer/) | 4 | yes | Broken internal article link |
+| [`crochet-car-tissue-box-holder`](https://cozyloops.site/posts/crochet-car-tissue-box-holder/) | 5 | yes | Broken internal article link |
 | [`crochet-champagne-glass-name-charms`](https://cozyloops.site/posts/crochet-champagne-glass-name-charms/) | 6 | yes | No automated issues found |
 | [`crochet-checkerboard-headband-panel`](https://cozyloops.site/posts/crochet-checkerboard-headband-panel/) | 6 | yes | No automated issues found |
 | [`crochet-christmas-tree-skirt-granny-stripes`](https://cozyloops.site/posts/crochet-christmas-tree-skirt-granny-stripes/) | 3 | yes | No automated issues found |
@@ -54,6 +56,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-corset-tops-lace-up`](https://cozyloops.site/posts/crochet-corset-tops-lace-up/) | 3 | yes | No automated issues found |
 | [`crochet-cottagecore-acorn-keepsake`](https://cozyloops.site/posts/crochet-cottagecore-acorn-keepsake/) | 6 | yes | No automated issues found |
 | [`crochet-daisy-bridal-hair-comb-motif`](https://cozyloops.site/posts/crochet-daisy-bridal-hair-comb-motif/) | 6 | yes | No automated issues found |
+| [`crochet-daisy-console-cover`](https://cozyloops.site/posts/crochet-daisy-console-cover/) | 5 | yes | Broken internal article link |
 | [`crochet-daisy-flower-bookmark-free-pattern`](https://cozyloops.site/posts/crochet-daisy-flower-bookmark-free-pattern/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-daisy-sunglasses-strap-cover`](https://cozyloops.site/posts/crochet-daisy-sunglasses-strap-cover/) | 6 | yes | No automated issues found |
 | [`crochet-disco-ball-hanging-medallion`](https://cozyloops.site/posts/crochet-disco-ball-hanging-medallion/) | 6 | yes | No automated issues found |
@@ -149,6 +152,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-strawberry-crossbody-bag-guide`](https://cozyloops.site/posts/crochet-strawberry-crossbody-bag-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-string-of-hearts-desk-planter`](https://cozyloops.site/posts/crochet-string-of-hearts-desk-planter/) | 6 | yes | No automated issues found |
 | [`crochet-summer-lemon-bunting-motifs`](https://cozyloops.site/posts/crochet-summer-lemon-bunting-motifs/) | 6 | yes | No automated issues found |
+| [`crochet-sun-visor-cover`](https://cozyloops.site/posts/crochet-sun-visor-cover/) | 5 | yes | Broken internal article link |
 | [`crochet-sunglasses-holder-strap`](https://cozyloops.site/posts/crochet-sunglasses-holder-strap/) | 3 | yes | No automated issues found |
 | [`crochet-tavern-coaster-with-a-mug-motif`](https://cozyloops.site/posts/crochet-tavern-coaster-with-a-mug-motif/) | 6 | yes | No automated issues found |
 | [`crochet-tide-pool-limpets-on-a-pebble-mat`](https://cozyloops.site/posts/crochet-tide-pool-limpets-on-a-pebble-mat/) | 6 | yes | No automated issues found |
@@ -224,7 +228,7 @@ Articles with AI/editorial illustration provenance: **18**.
 
 ## Automated findings
 
-- **8** article(s): Broken internal article link
+- **12** article(s): Broken internal article link
 - **18** article(s): Concept imagery: replace with real source photo before claiming a tested pattern
 - **15** article(s): Contact-sheet crop: higher-resolution original needed
 
