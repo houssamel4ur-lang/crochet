@@ -512,7 +512,7 @@ function article(slug){const p=posts.find(x=>x.slug===slug);if(!p){notFound();re
  updateCardLinks();
  requestAnimationFrame(scheduleReadingProgress);
  const printButton=document.querySelector('.article-print-button');
- if(printButton)printButton.addEventListener('click',()=>window.print());
+ if(printButton)printButton.addEventListener('click',()=>{recordPdfDownload(p.slug);window.print();});
  const shareButton=document.querySelector('.article-share-button');
  if(shareButton)shareButton.addEventListener('click',()=>shareArticle(
    new URL(postHref(p.slug),location.href).href,p.title,
@@ -577,6 +577,18 @@ async function recordCurrentView(){
     const accepted=await response.json();
     if(accepted===true){try{sessionStorage.setItem(key,'1');}catch{}}
   }catch(error){console.warn('Analytics unavailable:',error.message);}
+}
+async function recordPdfDownload(slug){
+  if(analyticsConsent()!=='yes'||navigator.doNotTrack==='1')return;
+  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug))return;
+  const page='pdf/post/'+slug;
+  const day=new Date().toISOString().slice(0,10),key='cozyloops_counted_'+day+'_'+page;
+  try{if(sessionStorage.getItem(key))return;}catch{}
+  const visitor=dailyVisitorId();if(!visitor)return;
+  try{
+    const response=await fetch(analyticsBase,{method:'POST',headers:{apikey:themeKey,'Content-Type':'application/json'},body:JSON.stringify({p_page:page,p_visitor:visitor}),keepalive:true});
+    if(response.ok&&await response.json()===true){try{sessionStorage.setItem(key,'1');}catch{}}
+  }catch{/* Stats must never block printing. */}
 }
 function privacyPage(){window.location.replace('/privacy-policy/');}
 function initAnalyticsConsent(){

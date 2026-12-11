@@ -41,17 +41,53 @@
     addEventListener("scroll", updateBackToTop, {passive:true});
   }
 
+  const consent = () => { try { return localStorage.getItem("cozyloops_analytics_consent") || ""; } catch { return ""; } };
+  const visitorId = () => {
+    const day = new Date().toISOString().slice(0,10);
+    const key = "cozyloops_visitor_day";
+    try {
+      const existing = JSON.parse(localStorage.getItem(key) || "null");
+      if (existing?.day === day && existing.id) return existing.id;
+      const id = crypto.randomUUID();
+      localStorage.setItem(key, JSON.stringify({day,id}));
+      return id;
+    } catch { return null; }
+  };
+  const record = async (pageKey = page) => {
+    if (consent() !== "yes" || navigator.doNotTrack === "1") return;
+    const key = "cozyloops_counted_" + new Date().toISOString().slice(0,10) + "_" + pageKey;
+    try { if (sessionStorage.getItem(key)) return; } catch {}
+    const id = visitorId();
+    if (!id) return;
+    try {
+      const response = await fetch(base, {
+        method:"POST",
+        headers:{apikey,"Content-Type":"application/json"},
+        body:JSON.stringify({p_page:pageKey,p_visitor:id}),
+        keepalive:true
+      });
+      if (response.ok && await response.json() === true) {
+        try { sessionStorage.setItem(key,"1"); } catch {}
+      }
+    } catch { /* Stats must never interrupt reading the article. */ }
+  };
   const printButton = document.getElementById("article-print-button");
   const pdfAdDialog = document.getElementById("article-pdf-ad-dialog");
   const pdfContinue = document.getElementById("article-pdf-continue");
   if (printButton && pdfAdDialog) {
     printButton.addEventListener("click", () => pdfAdDialog.showModal());
     if (pdfContinue) pdfContinue.addEventListener("click", () => {
+      record("pdf/" + page); /* PDF download intent; never blocks printing. */
       pdfAdDialog.close();
       window.setTimeout(() => window.print(), 300);
     });
     pdfAdDialog.addEventListener("click", event => {
       if (event.target === pdfAdDialog) pdfAdDialog.close();
+    });
+  } else if (printButton) {
+    printButton.addEventListener("click", () => {
+      record("pdf/" + page);
+      window.print();
     });
   }
   const shareButton = document.getElementById("article-share-button");
@@ -76,35 +112,6 @@
   manage.style.cssText = "min-height:44px;padding:9px 13px;margin:10px;border-radius:10px";
   manage.addEventListener("click", () => { banner.hidden = false; });
   document.querySelector("footer")?.appendChild(manage);
-  const consent = () => { try { return localStorage.getItem("cozyloops_analytics_consent") || ""; } catch { return ""; } };
-  const visitorId = () => {
-    const day = new Date().toISOString().slice(0,10);
-    const key = "cozyloops_visitor_day";
-    try {
-      const existing = JSON.parse(localStorage.getItem(key) || "null");
-      if (existing?.day === day && existing.id) return existing.id;
-      const id = crypto.randomUUID();
-      localStorage.setItem(key, JSON.stringify({day,id}));
-      return id;
-    } catch { return null; }
-  };
-  const record = async () => {
-    if (consent() !== "yes" || navigator.doNotTrack === "1") return;
-    const key = "cozyloops_counted_" + new Date().toISOString().slice(0,10) + "_" + page;
-    try { if (sessionStorage.getItem(key)) return; } catch {}
-    const id = visitorId();
-    if (!id) return;
-    try {
-      const response = await fetch(base, {
-        method:"POST",
-        headers:{apikey,"Content-Type":"application/json"},
-        body:JSON.stringify({p_page:page,p_visitor:id})
-      });
-      if (response.ok && await response.json() === true) {
-        try { sessionStorage.setItem(key,"1"); } catch {}
-      }
-    } catch { /* Stats must never interrupt reading the article. */ }
-  };
   const status = document.getElementById("article-consent-status");
   const optOut = document.getElementById("article-privacy-opt-out");
   if (status) status.textContent = consent() === "yes" ? "Optional analytics: enabled." : "Optional analytics: disabled.";
