@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **211**. Missing generated articles: **0**.
+Articles checked: **213**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **18**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -43,6 +43,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-car-coasters`](https://cozyloops.site/posts/crochet-car-coasters/) | 4 | yes | Broken internal article link |
 | [`crochet-car-keychain`](https://cozyloops.site/posts/crochet-car-keychain/) | 4 | yes | Broken internal article link |
 | [`crochet-car-mirror-hanging-plant`](https://cozyloops.site/posts/crochet-car-mirror-hanging-plant/) | 4 | yes | Broken internal article link |
+| [`crochet-car-seat-cover`](https://cozyloops.site/posts/crochet-car-seat-cover/) | 5 | yes | Broken internal article link |
 | [`crochet-champagne-glass-name-charms`](https://cozyloops.site/posts/crochet-champagne-glass-name-charms/) | 6 | yes | No automated issues found |
 | [`crochet-checkerboard-headband-panel`](https://cozyloops.site/posts/crochet-checkerboard-headband-panel/) | 6 | yes | No automated issues found |
 | [`crochet-christmas-tree-skirt-granny-stripes`](https://cozyloops.site/posts/crochet-christmas-tree-skirt-granny-stripes/) | 3 | yes | No automated issues found |
@@ -84,6 +85,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-guitar-pick-envelope`](https://cozyloops.site/posts/crochet-guitar-pick-envelope/) | 6 | yes | No automated issues found |
 | [`crochet-hanging-pea-vine-shelf-ornament`](https://cozyloops.site/posts/crochet-hanging-pea-vine-shelf-ornament/) | 6 | yes | No automated issues found |
 | [`crochet-harvest-corn-ornament`](https://cozyloops.site/posts/crochet-harvest-corn-ornament/) | 6 | yes | No automated issues found |
+| [`crochet-headrest-cover`](https://cozyloops.site/posts/crochet-headrest-cover/) | 4 | yes | Broken internal article link |
 | [`crochet-headscarf-lace-edge-pattern`](https://cozyloops.site/posts/crochet-headscarf-lace-edge-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-hedgehog-desk-pincushion`](https://cozyloops.site/posts/crochet-hedgehog-desk-pincushion/) | 6 | yes | No automated issues found |
 | [`crochet-hex-map-terrain-tiles`](https://cozyloops.site/posts/crochet-hex-map-terrain-tiles/) | 6 | yes | No automated issues found |
@@ -222,7 +224,7 @@ Articles with AI/editorial illustration provenance: **18**.
 
 ## Automated findings
 
-- **6** article(s): Broken internal article link
+- **8** article(s): Broken internal article link
 - **18** article(s): Concept imagery: replace with real source photo before claiming a tested pattern
 - **15** article(s): Contact-sheet crop: higher-resolution original needed
 
