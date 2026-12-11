@@ -71,13 +71,26 @@
       }
     } catch { /* Stats must never interrupt reading the article. */ }
   };
+  const recordPdf = async () => {
+    /* Download count only, per Houssam: not tied to analytics consent,
+       no visitor identity — fresh random UUID per click so every
+       download counts. Silent on failure, never blocks printing. */
+    try {
+      await fetch(base, {
+        method:"POST",
+        headers:{apikey,"Content-Type":"application/json"},
+        body:JSON.stringify({p_page:"pdf/" + page, p_visitor:crypto.randomUUID()}),
+        keepalive:true
+      });
+    } catch { /* Stats must never block printing. */ }
+  };
   const printButton = document.getElementById("article-print-button");
   const pdfAdDialog = document.getElementById("article-pdf-ad-dialog");
   const pdfContinue = document.getElementById("article-pdf-continue");
   if (printButton && pdfAdDialog) {
     printButton.addEventListener("click", () => pdfAdDialog.showModal());
     if (pdfContinue) pdfContinue.addEventListener("click", () => {
-      record("pdf/" + page); /* PDF download intent; never blocks printing. */
+      recordPdf();
       pdfAdDialog.close();
       window.setTimeout(() => window.print(), 300);
     });
@@ -86,7 +99,7 @@
     });
   } else if (printButton) {
     printButton.addEventListener("click", () => {
-      record("pdf/" + page);
+      recordPdf();
       window.print();
     });
   }

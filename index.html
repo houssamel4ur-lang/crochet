@@ -579,15 +579,11 @@ async function recordCurrentView(){
   }catch(error){console.warn('Analytics unavailable:',error.message);}
 }
 async function recordPdfDownload(slug){
-  if(analyticsConsent()!=='yes'||navigator.doNotTrack==='1')return;
+  /* Download count only, per Houssam: not tied to analytics consent,
+     no visitor identity — fresh random UUID per click. */
   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug))return;
-  const page='pdf/post/'+slug;
-  const day=new Date().toISOString().slice(0,10),key='cozyloops_counted_'+day+'_'+page;
-  try{if(sessionStorage.getItem(key))return;}catch{}
-  const visitor=dailyVisitorId();if(!visitor)return;
   try{
-    const response=await fetch(analyticsBase,{method:'POST',headers:{apikey:themeKey,'Content-Type':'application/json'},body:JSON.stringify({p_page:page,p_visitor:visitor}),keepalive:true});
-    if(response.ok&&await response.json()===true){try{sessionStorage.setItem(key,'1');}catch{}}
+    await fetch(analyticsBase,{method:'POST',headers:{apikey:themeKey,'Content-Type':'application/json'},body:JSON.stringify({p_page:'pdf/post/'+slug,p_visitor:crypto.randomUUID()}),keepalive:true});
   }catch{/* Stats must never block printing. */}
 }
 function privacyPage(){window.location.replace('/privacy-policy/');}
