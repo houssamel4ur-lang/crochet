@@ -490,7 +490,7 @@ def render_page(article, css, articles=None):
         "mainEntityOfPage": canonical,
         "url": canonical,
         "publisher": {"@type": "Organization", "name": "CozyLoops"},
-        "author": {"@type": "Person", "name": author["name"], "url": author["url"]},
+        "author": {"@type": "Person" if author["slug"] == "houssam-el-ouardy" else "Organization", "name": author["name"], "url": author["url"]},
         **({"datePublished": published} if published_label else {}),
         **({"dateModified": modified} if modified_label else {}),
         "articleSection": category,
@@ -530,7 +530,7 @@ def render_page(article, css, articles=None):
         faq_json = ('<script type="application/ld+json">'
                     + json.dumps(faq_structured, ensure_ascii=False).replace("<", "\\u003c")
                     + '</script>')
-    author_bio_html = (f'<section class="author-bio" aria-label="About the author"><span class="author-initials" aria-hidden="true">{esc(author["initials"])}</span><div><strong><a href="{esc(author["url"])}">{esc(author["name"])}</a></strong><p>{esc(author["bio"])} <a href="{BASE}contact/">Send a question or correction</a>.</p></div></section>')
+    author_bio_html = (f'<section class="author-bio" aria-label="About the editorial team"><span class="author-initials" aria-hidden="true">{esc(author["initials"])}</span><div><strong><a href="{esc(author["url"])}">{esc(author["name"])}</a></strong><p>{esc(author["bio"])} <a href="{BASE}contact/">Send a question or correction</a>.</p></div></section>')
     social_image = f'<meta property="og:image" content="{esc(cover)}">' if cover else ""
     return inject_hb_ads(f'''<!doctype html>
 <html lang="en">
@@ -657,7 +657,7 @@ def render_author_page(author, articles, css):
 <main id="content"><article class="article">
 <a class="back" href="{BASE}#articles">← Back to all articles</a>
 <h1>{esc(author["name"])}</h1>
-<section class="author-bio" aria-label="About the author"><span class="author-initials" aria-hidden="true">{esc(author["initials"])}</span><div><strong>{esc(author["name"])}</strong><p>{esc(author["bio"])} <a href="{BASE}contact/">Send a question or correction</a>.</p></div></section>
+<section class="author-bio" aria-label="About the editorial team"><span class="author-initials" aria-hidden="true">{esc(author["initials"])}</span><div><strong>{esc(author["name"])}</strong><p>{esc(author["bio"])} <a href="{BASE}contact/">Send a question or correction</a>.</p></div></section>
 <h2>Articles by {esc(author["name"])} ({len(items)})</h2>
 <ul>{links}</ul>
 </article></main>
