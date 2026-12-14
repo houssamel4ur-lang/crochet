@@ -3,8 +3,8 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **223**. Missing generated articles: **0**.
-Articles with AI/editorial illustration provenance: **18**.
+Articles checked: **226**. Missing generated articles: **0**.
+Articles with AI/editorial illustration provenance: **21**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
 |---|---:|---|---|
@@ -31,6 +31,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-baby-booties-sizing-sole-guide`](https://cozyloops.site/posts/crochet-baby-booties-sizing-sole-guide/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-baker-recipe-card-sleeve`](https://cozyloops.site/posts/crochet-baker-recipe-card-sleeve/) | 6 | yes | No automated issues found |
 | [`crochet-balaclava-hood-beginner-pattern`](https://cozyloops.site/posts/crochet-balaclava-hood-beginner-pattern/) | 3 | yes | No automated issues found |
+| [`crochet-black-lace-mesh-crop-top`](https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/) | 3 | yes | Concept imagery: replace with real source photo before claiming a tested pattern |
 | [`crochet-bouquet-memory-wrap`](https://cozyloops.site/posts/crochet-bouquet-memory-wrap/) | 6 | yes | No automated issues found |
 | [`crochet-bow-keychain-free-pattern`](https://cozyloops.site/posts/crochet-bow-keychain-free-pattern/) | 4 | yes | Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-bucket-hat-daisies`](https://cozyloops.site/posts/crochet-bucket-hat-daisies/) | 3 | yes | No automated issues found |
@@ -88,6 +89,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-gardener-seed-packet-wallet`](https://cozyloops.site/posts/crochet-gardener-seed-packet-wallet/) | 6 | yes | No automated issues found |
 | [`crochet-gear-shift-cover`](https://cozyloops.site/posts/crochet-gear-shift-cover/) | 4 | yes | Broken internal article link |
 | [`crochet-gift-tags-mini-motifs-pattern`](https://cozyloops.site/posts/crochet-gift-tags-mini-motifs-pattern/) | 3 | yes | No automated issues found |
+| [`crochet-goth-corset-lace-up-top`](https://cozyloops.site/posts/crochet-goth-corset-lace-up-top/) | 3 | yes | Concept imagery: replace with real source photo before claiming a tested pattern |
 | [`crochet-granny-square-vest-and-striped-summer-top`](https://cozyloops.site/posts/crochet-granny-square-vest-and-striped-summer-top/) | 3 | yes | No automated issues found |
 | [`crochet-guitar-pick-envelope`](https://cozyloops.site/posts/crochet-guitar-pick-envelope/) | 6 | yes | No automated issues found |
 | [`crochet-hanging-pea-vine-shelf-ornament`](https://cozyloops.site/posts/crochet-hanging-pea-vine-shelf-ornament/) | 6 | yes | No automated issues found |
@@ -151,6 +153,7 @@ Articles with AI/editorial illustration provenance: **18**.
 | [`crochet-snowman-amigurumi-scarf-top-hat`](https://cozyloops.site/posts/crochet-snowman-amigurumi-scarf-top-hat/) | 3 | yes | No automated issues found |
 | [`crochet-spare-tire-cover`](https://cozyloops.site/posts/crochet-spare-tire-cover/) | 4 | yes | Broken internal article link |
 | [`crochet-spell-scroll-pencil-wrap`](https://cozyloops.site/posts/crochet-spell-scroll-pencil-wrap/) | 6 | yes | No automated issues found |
+| [`crochet-spiderweb-bralette-top`](https://cozyloops.site/posts/crochet-spiderweb-bralette-top/) | 3 | yes | Concept imagery: replace with real source photo before claiming a tested pattern |
 | [`crochet-spring-bird-nest-display`](https://cozyloops.site/posts/crochet-spring-bird-nest-display/) | 6 | yes | No automated issues found |
 | [`crochet-star-garland-mantel-pattern`](https://cozyloops.site/posts/crochet-star-garland-mantel-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-steering-wheel-cover`](https://cozyloops.site/posts/crochet-steering-wheel-cover/) | 4 | yes | Broken internal article link |
@@ -235,7 +238,7 @@ Articles with AI/editorial illustration provenance: **18**.
 ## Automated findings
 
 - **18** article(s): Broken internal article link
-- **18** article(s): Concept imagery: replace with real source photo before claiming a tested pattern
+- **21** article(s): Concept imagery: replace with real source photo before claiming a tested pattern
 - **15** article(s): Contact-sheet crop: higher-resolution original needed
 
 ## Checks that still require a real person or direct infrastructure access
