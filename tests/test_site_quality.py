@@ -383,7 +383,10 @@ class SiteQualityTests(unittest.TestCase):
         self.assertEqual(set(urls),
             {PUBLIC_BASE} | {PUBLIC_BASE + "posts/" + slug + "/" for slug in self.manifest}
             | {PUBLIC_BASE + page + "/" for page in legal_pages}
-            | {PUBLIC_BASE + "authors/" + author["slug"] + "/" for author in authors})
+            | {PUBLIC_BASE + "authors/" + author["slug"] + "/" for author in authors}
+            | {PUBLIC_BASE + "categories/"}
+            | {PUBLIC_BASE + "categories/" + d.name + "/"
+               for d in (ROOT / "categories").iterdir() if d.is_dir()})
         for page in legal_pages:
             content = (ROOT / page / "index.html").read_text(encoding="utf-8")
             self.assertIn('<link rel="canonical" href="' + PUBLIC_BASE + page + '/"', content)

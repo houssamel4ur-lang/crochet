@@ -724,6 +724,7 @@ def render_page(article, css, articles=None):
 {faq_json}
 <script defer src="{BASE}scripts/article_analytics.js"></script>
 <script defer src="../../scripts/site_navigation.js"></script>
+<script defer src="/scripts/favorites.js"></script>
 <style>{css}
 
 .article-cover{{max-height:520px;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:16px;background:#f8f5ef}}
@@ -769,12 +770,12 @@ def render_page(article, css, articles=None):
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
-<header><nav class="nav top-nav" aria-label="Main navigation"><a class="brand" href="{BASE}">CozyLoops ♡</a><div class="top-links" aria-label="Site pages"><a href="{BASE}#home">Home</a><a href="{BASE}#articles">Articles</a><a href="{BASE}#categories">Categories</a><a href="{BASE}about/">About</a><a href="{BASE}contact/">Contact</a></div><a class="nav-search-trigger" href="{BASE}#search-articles" aria-label="Search crochet articles" title="Search articles"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></a></nav></header>
+<header><nav class="nav top-nav" aria-label="Main navigation"><a class="brand" href="{BASE}">CozyLoops ♡</a><div class="top-links" aria-label="Site pages"><a href="{BASE}#home">Home</a><a href="{BASE}#articles">Articles</a><a href="{BASE}categories/">Categories</a><a href="{BASE}about/">About</a><a href="{BASE}contact/">Contact</a></div><a class="nav-search-trigger" href="{BASE}#search-articles" aria-label="Search crochet articles" title="Search articles"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></a></nav></header>
 <div class="reading-progress" id="reading-progress" role="progressbar" aria-label="Article reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
 <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>↑ Top</button>
 <main id="content"><article class="{article_class}">
 <a class="back" href="{BASE}#articles">← Back to all articles</a>
-<div class="tag">{esc(category)}</div>
+<div class="tag"><a href="{esc(category_url(category))}">{esc(category)}</a></div>
 <h1>{esc(title)}</h1>
 <p class="meta">{esc(byline)}</p>
 <div class="article-share"><button type="button" id="article-share-button" class="article-share-button">Share this article</button><button type="button" id="article-print-button" class="article-print-button">Print / Save PDF</button><span id="article-share-status" role="status" aria-live="polite"></span></div>
@@ -798,6 +799,128 @@ def render_page(article, css, articles=None):
 ''')
 
 
+
+def category_slug(category):
+    slug = re.sub(r"[^a-z0-9]+", "-", str(category or "").lower()).strip("-")
+    return slug or "crochet-patterns"
+
+
+def category_url(category):
+    return BASE + "categories/" + category_slug(category) + "/"
+
+
+def _listing_header():
+    return (f'<header><nav class="nav top-nav" aria-label="Main navigation">'
+            f'<a class="brand" href="{BASE}">CozyLoops ♡</a>'
+            f'<div class="top-links" aria-label="Site pages">'
+            f'<a href="{BASE}#home">Home</a><a href="{BASE}#articles">Articles</a>'
+            f'<a href="{BASE}categories/">Categories</a><a href="{BASE}about/">About</a>'
+            f'<a href="{BASE}contact/">Contact</a></div>'
+            f'<a class="nav-search-trigger" href="{BASE}#search-articles" aria-label="Search crochet articles" title="Search articles">'
+            f'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></a>'
+            f'</nav></header>')
+
+
+def _listing_footer():
+    return (f'<footer><div class="footer-inner"><div><a class="brand" href="{BASE}">CozyLoops ♡</a>'
+            f'<p>Slow down, pick up your yarn, and create something lovely.</p></div>'
+            f'<div><a href="{BASE}about/">About</a><a href="{BASE}contact/">Contact</a>'
+            f'<a href="{BASE}privacy-policy/">Privacy Policy</a><a href="{BASE}terms/">Terms</a>'
+            f'<a href="{BASE}disclosure/">Disclosure</a><a href="{BASE}cookie-policy/">Cookie Policy</a>'
+            f'<a href="{BASE}sitemap/">Sitemap</a><a href="{BASE}sitemap.xml">XML Sitemap</a></div></div></footer>')
+
+
+def _article_card(item):
+    slug = item["slug"]
+    cover = safe_image(item.get("image_url"))
+    category = str(item.get("category") or "Crochet Patterns")
+    image = (f'<a class="card-media" href="{BASE}posts/{quote(slug)}/" data-post-slug="{esc(slug)}">'
+             f'<img loading="lazy" src="{esc(cover)}" alt="{esc(item["title"])}" width="640" height="400" decoding="async"></a>') if cover else ""
+    return (f'<article class="card">{image}<div class="card-body">'
+            f'<span class="tag">{esc(category)}</span>'
+            f'<h3><a href="{BASE}posts/{quote(slug)}/" data-post-slug="{esc(slug)}">{esc(item["title"])}</a></h3>'
+            f'<p>{esc(seo_description(item))}</p>'
+            f'<a class="text-link" href="{BASE}posts/{quote(slug)}/">Read article →</a>'
+            f'</div></article>')
+
+
+def grouped_categories(articles):
+    groups = {}
+    for item in articles:
+        category = str(item.get("category") or "Crochet Patterns").strip() or "Crochet Patterns"
+        groups.setdefault(category, []).append(item)
+    return dict(sorted(groups.items(), key=lambda kv: kv[0].lower()))
+
+
+def render_categories_index(articles, css):
+    groups = grouped_categories(articles)
+    cards = "".join(
+        f'<article class="card"><div class="card-body"><span class="tag">{len(items)} article(s)</span>'
+        f'<h3><a href="{esc(category_url(category))}">{esc(category)}</a></h3>'
+        f'<p>Explore {esc(category.lower())} crochet articles and ideas.</p>'
+        f'<a class="text-link" href="{esc(category_url(category))}">View category →</a></div></article>'
+        for category, items in groups.items()
+    )
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crochet Categories | CozyLoops</title>
+<meta name="description" content="Browse CozyLoops crochet articles by category and style.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="{BASE}categories/">
+<link rel="icon" type="image/svg+xml" href="{BASE}favicon.svg">
+<script defer src="/scripts/site_navigation.js"></script>
+<script defer src="/scripts/favorites.js"></script>
+<style>{css}</style>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+{_listing_header()}
+<main id="content"><section class="section"><div class="container">
+<span class="eyebrow">Explore by style</span>
+<h1>Crochet Categories</h1>
+<p>{len(articles)} article(s) in {len(groups)} categories.</p>
+<div class="grid">{cards}</div>
+</div></section></main>
+{_listing_footer()}
+</body>
+</html>
+"""
+
+
+def render_category_page(category, items, css):
+    cards = "".join(_article_card(item) for item in items)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(category)} Crochet Articles | CozyLoops</title>
+<meta name="description" content="Browse {esc(category.lower())} crochet articles, patterns and ideas at CozyLoops.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="{esc(category_url(category))}">
+<link rel="icon" type="image/svg+xml" href="{BASE}favicon.svg">
+<script defer src="/scripts/site_navigation.js"></script>
+<script defer src="/scripts/favorites.js"></script>
+<style>{css}</style>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+{_listing_header()}
+<main id="content"><section class="section"><div class="container">
+<a class="text-link" href="{BASE}categories/">← All categories</a>
+<h1>{esc(category)}</h1>
+<p>{len(items)} article(s)</p>
+<div class="grid">{cards}</div>
+</div></section></main>
+{_listing_footer()}
+</body>
+</html>
+"""
+
+
 def render_author_page(author, articles, css):
     """Bio page for one contributor, listing their articles."""
     items = [item for item in articles if resolve_author(item)["slug"] == author["slug"]]
@@ -819,7 +942,7 @@ def render_author_page(author, articles, css):
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
-<header><nav class="nav top-nav" aria-label="Main navigation"><a class="brand" href="{BASE}">CozyLoops ♡</a><div class="top-links" aria-label="Site pages"><a href="{BASE}#home">Home</a><a href="{BASE}#articles">Articles</a><a href="{BASE}#categories">Categories</a><a href="{BASE}about/">About</a><a href="{BASE}contact/">Contact</a></div></nav></header>
+<header><nav class="nav top-nav" aria-label="Main navigation"><a class="brand" href="{BASE}">CozyLoops ♡</a><div class="top-links" aria-label="Site pages"><a href="{BASE}#home">Home</a><a href="{BASE}#articles">Articles</a><a href="{BASE}categories/">Categories</a><a href="{BASE}about/">About</a><a href="{BASE}contact/">Contact</a></div></nav></header>
 <main id="content"><article class="article">
 <a class="back" href="{BASE}#articles">← Back to all articles</a>
 <h1>{esc(author["name"])}</h1>
@@ -903,6 +1026,27 @@ def main():
         (page_dir / "index.html").write_text(render_page(item, css, articles), encoding="utf-8")
         lastmod = sitemap_date(item.get("updated_at") or item.get("published_at") or item.get("created_at"))
         sitemap.append((BASE + "posts/" + slug + "/", lastmod))
+    categories_root = ROOT / "categories"
+    categories_root.mkdir(exist_ok=True)
+    groups = grouped_categories(articles)
+    (categories_root / "index.html").write_text(render_categories_index(articles, css), encoding="utf-8")
+    sitemap.append((BASE + "categories/", ""))
+    live_category_slugs = set()
+    for category, items in groups.items():
+        slug = category_slug(category)
+        live_category_slugs.add(slug)
+        category_dir = categories_root / slug
+        category_dir.mkdir(parents=True, exist_ok=True)
+        (category_dir / "index.html").write_text(render_category_page(category, items, css), encoding="utf-8")
+        category_lastmod = max((sitemap_date(a.get("updated_at") or a.get("published_at") or a.get("created_at")) for a in items), default="")
+        sitemap.append((category_url(category), category_lastmod))
+    for stale in categories_root.iterdir():
+        if stale.is_dir() and stale.name not in live_category_slugs:
+            stale_page = stale / "index.html"
+            if stale_page.exists():
+                stale_page.unlink()
+            try: stale.rmdir()
+            except OSError: pass
     for author in AUTHORS:
         author_dir = ROOT / "authors" / author["slug"]
         author_dir.mkdir(parents=True, exist_ok=True)

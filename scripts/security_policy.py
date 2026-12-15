@@ -39,7 +39,8 @@ def main():
     receipt_page = ROOT / 'contact' / 'thanks' / 'index.html'
     if receipt_page.is_file():
         legal_paths.append(receipt_page)
-    paths = [ROOT / 'index.html', ROOT / 'admin/index.html', ROOT / '404.html', *sorted((ROOT / 'posts').glob('*/index.html')), *legal_paths]
+    paths = [ROOT / 'index.html', ROOT / 'admin/index.html', ROOT / '404.html', *sorted((ROOT / 'posts').glob('*/index.html')), *sorted((ROOT / 'categories').glob('**/index.html')), ROOT / 'favorites/index.html', *legal_paths]
+    paths = [path for path in paths if path.is_file()]
     for path in paths:
         text = path.read_text()
         path.write_text(protect(text, path.parent.name == 'admin', path.parent.name == 'contact'))

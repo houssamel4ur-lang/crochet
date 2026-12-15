@@ -31,7 +31,7 @@
   }
 
   // Keep existing static article URLs, while directing legal links to standalone pages.
-  const directoryLinks = {About:'/about/',Contact:'/contact/'};
+  const directoryLinks = {About:'/about/',Contact:'/contact/',Categories:'/categories/'};
   nav.querySelectorAll('.top-links a').forEach(link => {
     const destination = directoryLinks[link.textContent.trim()];
     if (destination) link.href = destination;
