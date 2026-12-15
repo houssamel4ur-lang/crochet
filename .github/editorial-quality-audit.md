@@ -3,8 +3,8 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **64**. Missing generated articles: **0**.
-Articles with AI/editorial illustration provenance: **5**.
+Articles checked: **67**. Missing generated articles: **0**.
+Articles with AI/editorial illustration provenance: **8**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
 |---|---:|---|---|
@@ -14,6 +14,7 @@ Articles with AI/editorial illustration provenance: **5**.
 | [`chunky-ribbed-crochet-scarf-pattern`](https://cozyloops.site/posts/chunky-ribbed-crochet-scarf-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-balaclava-hood-beginner-pattern`](https://cozyloops.site/posts/crochet-balaclava-hood-beginner-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-beginners-guide-complete-introduction`](https://cozyloops.site/posts/crochet-beginners-guide-complete-introduction/) | 4 | yes | No automated issues found |
+| [`crochet-bell-sleeve-gothic-top`](https://cozyloops.site/posts/crochet-bell-sleeve-gothic-top/) | 3 | yes | Concept imagery: replace with real source photo before claiming a tested pattern |
 | [`crochet-black-lace-mesh-crop-top`](https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/) | 3 | yes | Concept imagery: replace with real source photo before claiming a tested pattern |
 | [`crochet-bucket-hat-daisies`](https://cozyloops.site/posts/crochet-bucket-hat-daisies/) | 3 | yes | No automated issues found |
 | [`crochet-burgundy-peplum-and-pink-lace-crop-top`](https://cozyloops.site/posts/crochet-burgundy-peplum-and-pink-lace-crop-top/) | 3 | yes | No automated issues found |
@@ -34,9 +35,11 @@ Articles with AI/editorial illustration provenance: **5**.
 | [`crochet-goth-corset-lace-up-top`](https://cozyloops.site/posts/crochet-goth-corset-lace-up-top/) | 3 | yes | Concept imagery: replace with real source photo before claiming a tested pattern |
 | [`crochet-granny-square-vest-and-striped-summer-top`](https://cozyloops.site/posts/crochet-granny-square-vest-and-striped-summer-top/) | 3 | yes | No automated issues found |
 | [`crochet-headrest-cover`](https://cozyloops.site/posts/crochet-headrest-cover/) | 4 | yes | Broken internal article link |
+| [`crochet-lace-bolero-shrug`](https://cozyloops.site/posts/crochet-lace-bolero-shrug/) | 3 | yes | Concept imagery: replace with real source photo before claiming a tested pattern |
 | [`crochet-leg-warmers-free-pattern`](https://cozyloops.site/posts/crochet-leg-warmers-free-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-seatbelt-cover`](https://cozyloops.site/posts/crochet-seatbelt-cover/) | 4 | yes | Broken internal article link |
 | [`crochet-skirt-patterns`](https://cozyloops.site/posts/crochet-skirt-patterns/) | 3 | yes | No automated issues found |
+| [`crochet-skull-granny-square-top`](https://cozyloops.site/posts/crochet-skull-granny-square-top/) | 3 | yes | Concept imagery: replace with real source photo before claiming a tested pattern |
 | [`crochet-spare-tire-cover`](https://cozyloops.site/posts/crochet-spare-tire-cover/) | 4 | yes | Broken internal article link |
 | [`crochet-spiderweb-bralette-top`](https://cozyloops.site/posts/crochet-spiderweb-bralette-top/) | 3 | yes | Concept imagery: replace with real source photo before claiming a tested pattern |
 | [`crochet-steering-wheel-cover`](https://cozyloops.site/posts/crochet-steering-wheel-cover/) | 4 | yes | Broken internal article link |
@@ -76,7 +79,7 @@ Articles with AI/editorial illustration provenance: **5**.
 ## Automated findings
 
 - **22** article(s): Broken internal article link
-- **5** article(s): Concept imagery: replace with real source photo before claiming a tested pattern
+- **8** article(s): Concept imagery: replace with real source photo before claiming a tested pattern
 - **2** article(s): Contact-sheet crop: higher-resolution original needed
 
 ## Checks that still require a real person or direct infrastructure access
