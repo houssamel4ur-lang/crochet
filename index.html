@@ -224,7 +224,8 @@ async function loadPublishedPosts(){
       return data&&typeof data==='object'&&!Array.isArray(data)?data:{};
     }catch{return {};}
   };
-  const [editorial,uniqueExcerpts]=await Promise.all([readEditorial(),readUniqueExcerpts()]);
+  const readLiveSlugs=async()=>{try{const r=await fetch('posts/manifest.json',{cache:'no-store'});if(!r.ok)return null;const d=await r.json();return Array.isArray(d)?new Set(d.filter(x=>typeof x==='string')):null}catch{return null}};
+  const [editorial,uniqueExcerpts,liveSlugs]=await Promise.all([readEditorial(),readUniqueExcerpts(),readLiveSlugs()]);
   const renderAll=remote=>{
     const chosen=new Map([[featuredEditorial.slug,{
       slug:featuredEditorial.slug,title:featuredEditorial.title,category:featuredEditorial.category,
@@ -249,6 +250,7 @@ async function loadPublishedPosts(){
     posts.length=0;
     categories.splice(1,categories.length-1,'Beginner Tutorials','Free Patterns','Amigurumi','Crochet Tips');
     for(const p of chosen.values()){
+      if(liveSlugs&&!liveSlugs.has(p.slug))continue;
       if(!p||typeof p.slug!=='string'||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug)
          ||removedStarterSlugs.has(p.slug)||typeof p.title!=='string'||!p.title.trim())continue;
       const body=typeof p.content==='string'?p.content:'';
