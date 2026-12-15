@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **63**. Missing generated articles: **0**.
+Articles checked: **64**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **5**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -13,6 +13,7 @@ Articles with AI/editorial illustration provenance: **5**.
 | [`chunky-crochet-infinity-scarf`](https://cozyloops.site/posts/chunky-crochet-infinity-scarf/) | 3 | yes | No automated issues found |
 | [`chunky-ribbed-crochet-scarf-pattern`](https://cozyloops.site/posts/chunky-ribbed-crochet-scarf-pattern/) | 3 | yes | No automated issues found |
 | [`crochet-balaclava-hood-beginner-pattern`](https://cozyloops.site/posts/crochet-balaclava-hood-beginner-pattern/) | 3 | yes | No automated issues found |
+| [`crochet-beginners-guide-complete-introduction`](https://cozyloops.site/posts/crochet-beginners-guide-complete-introduction/) | 4 | yes | No automated issues found |
 | [`crochet-black-lace-mesh-crop-top`](https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/) | 3 | yes | Concept imagery: replace with real source photo before claiming a tested pattern |
 | [`crochet-bucket-hat-daisies`](https://cozyloops.site/posts/crochet-bucket-hat-daisies/) | 3 | yes | No automated issues found |
 | [`crochet-burgundy-peplum-and-pink-lace-crop-top`](https://cozyloops.site/posts/crochet-burgundy-peplum-and-pink-lace-crop-top/) | 3 | yes | No automated issues found |
