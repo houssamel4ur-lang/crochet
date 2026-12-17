@@ -1,0 +1,46 @@
+name: Merge Germany articles
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Merge articles and rebuild SEO pages
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          main_path = pathlib.Path('content/github_articles.json')
+          new_path = pathlib.Path('content/articles.json')
+          existing = json.loads(main_path.read_text(encoding='utf-8'))
+          incoming = json.loads(new_path.read_text(encoding='utf-8'))
+          if isinstance(existing, dict):
+              key = 'articles' if 'articles' in existing else next(k for k,v in existing.items() if isinstance(v, list))
+              items = existing[key]
+          else:
+              items = existing
+          if isinstance(incoming, dict):
+              incoming = incoming.get('articles', [incoming])
+          by_slug = {a.get('slug'): a for a in items}
+          added = []
+          for article in incoming:
+              slug = article.get('slug')
+              if slug in by_slug:
+                  items[items.index(by_slug[slug])] = article
+              else:
+                  items.append(article)
+                  added.append(slug)
+          print('Merged slugs:', [a.get('slug') for a in incoming])
+          print('Newly added:', added)
+          print('Total articles:', len(items))
+          main_path.write_text(json.dumps(existing, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          PY
+          python3 scripts/build_seo.py
+          rm content/articles.json .github/workflows/merge-germany-articles.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Publish 3 Germany dark crochet pants articles"
+          git push
