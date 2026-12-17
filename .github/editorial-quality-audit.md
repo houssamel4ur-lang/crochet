@@ -3,7 +3,7 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **67**. Missing generated articles: **0**.
+Articles checked: **70**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **8**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
@@ -49,6 +49,7 @@ Articles with AI/editorial illustration provenance: **8**.
 | [`crochet-tops-with-floral-headpieces`](https://cozyloops.site/posts/crochet-tops-with-floral-headpieces/) | 3 | yes | No automated issues found |
 | [`crochet-travel-pillow`](https://cozyloops.site/posts/crochet-travel-pillow/) | 4 | yes | Broken internal article link |
 | [`crochet-triangle-shawl-lace-kerchief`](https://cozyloops.site/posts/crochet-triangle-shawl-lace-kerchief/) | 3 | yes | No automated issues found |
+| [`cyber-gothic-cargo-haekelhose-schwarz`](https://cozyloops.site/posts/cyber-gothic-cargo-haekelhose-schwarz/) | 5 | yes | No automated issues found |
 | [`daisy-granny-square-blanket-guide`](https://cozyloops.site/posts/daisy-granny-square-blanket-guide/) | 3 | yes | Broken internal article link |
 | [`easy-lacy-crochet-summer-tops`](https://cozyloops.site/posts/easy-lacy-crochet-summer-tops/) | 3 | yes | No automated issues found |
 | [`floral-crochet-tops-3d-flowers`](https://cozyloops.site/posts/floral-crochet-tops-3d-flowers/) | 3 | yes | No automated issues found |
@@ -61,6 +62,7 @@ Articles with AI/editorial illustration provenance: **8**.
 | [`granny-square-crochet-vest-patterns`](https://cozyloops.site/posts/granny-square-crochet-vest-patterns/) | 3 | yes | No automated issues found |
 | [`granny-square-flower-scarves`](https://cozyloops.site/posts/granny-square-flower-scarves/) | 3 | yes | No automated issues found |
 | [`granny-stripe-crochet-scarf-pattern`](https://cozyloops.site/posts/granny-stripe-crochet-scarf-pattern/) | 3 | yes | No automated issues found |
+| [`haekelhose-victorian-vampire-spitze-schlaghose`](https://cozyloops.site/posts/haekelhose-victorian-vampire-spitze-schlaghose/) | 5 | yes | No automated issues found |
 | [`lightweight-mesh-crochet-scarves`](https://cozyloops.site/posts/lightweight-mesh-crochet-scarves/) | 3 | yes | No automated issues found |
 | [`mini-cat-amigurumi-pocket-size`](https://cozyloops.site/posts/mini-cat-amigurumi-pocket-size/) | 3 | yes | No automated issues found |
 | [`mini-frog-amigurumi-crown-pattern`](https://cozyloops.site/posts/mini-frog-amigurumi-crown-pattern/) | 3 | yes | No automated issues found |
@@ -74,6 +76,7 @@ Articles with AI/editorial illustration provenance: **8**.
 | [`shell-stitch-crochet-scarves`](https://cozyloops.site/posts/shell-stitch-crochet-scarves/) | 3 | yes | No automated issues found |
 | [`slouchy-crochet-beanie-pattern`](https://cozyloops.site/posts/slouchy-crochet-beanie-pattern/) | 3 | yes | No automated issues found |
 | [`sunflower-crochet-tops-and-shawls`](https://cozyloops.site/posts/sunflower-crochet-tops-and-shawls/) | 3 | yes | No automated issues found |
+| [`totenkopf-tapestry-haekelhose-wide-leg`](https://cozyloops.site/posts/totenkopf-tapestry-haekelhose-wide-leg/) | 5 | yes | No automated issues found |
 | [`winter-shawl-with-pockets-crochet`](https://cozyloops.site/posts/winter-shawl-with-pockets-crochet/) | 3 | yes | No automated issues found |
 
 ## Automated findings
