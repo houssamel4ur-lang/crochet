@@ -200,8 +200,8 @@ class EditorialSeoQuality(unittest.TestCase):
         self.assertEqual(resolve_author({"slug": "x", "category": "Amigurumi"})["name"], "CozyLoops Editorial Team — Amigurumi")
         self.assertEqual(resolve_author({"slug": "x", "category": "Wearable Crochet"})["name"], "CozyLoops Editorial Team — Wearable Crochet")
         self.assertEqual(resolve_author({"slug": "x", "category": "Home Decor"})["name"], "CozyLoops Editorial Team — Home Decor")
-        self.assertEqual(resolve_author({"slug": "x", "category": "Accessories"})["name"], "CozyLoops Editorial Team — Accessories")
-        self.assertEqual(resolve_author({"slug": "x", "category": "Beginner Tutorials"})["name"], "CozyLoops Editorial Team — Beginner Tutorials")
+        self.assertEqual(resolve_author({"slug": "x", "category": "Accessories"})["name"], "CozyLoops Editorial Team — Small Projects")
+        self.assertEqual(resolve_author({"slug": "x", "category": "Beginner Tutorials"})["name"], "CozyLoops Editorial Team — Beginners")
         for slug in KEEP_HOUSSAM_SLUGS:
             with self.subTest(slug=slug):
                 self.assertEqual(resolve_author({"slug": slug, "category": "Amigurumi"}), HOUSSAM_AUTHOR)
