@@ -197,11 +197,11 @@ class EditorialSeoQuality(unittest.TestCase):
 
     def test_author_resolved_by_category_and_exclusion(self):
         self.assertEqual(len(AUTHORS), 5)
-        self.assertEqual(resolve_author({"slug": "x", "category": "Amigurumi"})["name"], "Emma Carter")
-        self.assertEqual(resolve_author({"slug": "x", "category": "Wearable Crochet"})["name"], "Grace Miller")
-        self.assertEqual(resolve_author({"slug": "x", "category": "Home Decor"})["name"], "Sophie Hayes")
-        self.assertEqual(resolve_author({"slug": "x", "category": "Accessories"})["name"], "Mia Thompson")
-        self.assertEqual(resolve_author({"slug": "x", "category": "Beginner Tutorials"})["name"], "Lily Bennett")
+        self.assertEqual(resolve_author({"slug": "x", "category": "Amigurumi"})["name"], "CozyLoops Editorial Team — Amigurumi")
+        self.assertEqual(resolve_author({"slug": "x", "category": "Wearable Crochet"})["name"], "CozyLoops Editorial Team — Wearable Crochet")
+        self.assertEqual(resolve_author({"slug": "x", "category": "Home Decor"})["name"], "CozyLoops Editorial Team — Home Decor")
+        self.assertEqual(resolve_author({"slug": "x", "category": "Accessories"})["name"], "CozyLoops Editorial Team — Accessories")
+        self.assertEqual(resolve_author({"slug": "x", "category": "Beginner Tutorials"})["name"], "CozyLoops Editorial Team — Beginner Tutorials")
         for slug in KEEP_HOUSSAM_SLUGS:
             with self.subTest(slug=slug):
                 self.assertEqual(resolve_author({"slug": slug, "category": "Amigurumi"}), HOUSSAM_AUTHOR)
@@ -217,11 +217,11 @@ class EditorialSeoQuality(unittest.TestCase):
             "excerpt": "A sample amigurumi pattern with a resolved contributor author.",
         }
         page = render_page(amigurumi, "body{color:#29342d}", [])
-        self.assertIn("By Emma Carter", page)
-        self.assertIn('"name": "Emma Carter"', page)
+        self.assertIn("By CozyLoops Editorial Team — Amigurumi", page)
+        self.assertIn('"name": "CozyLoops Editorial Team — Amigurumi"', page)
         self.assertIn("https://cozyloops.site/authors/emma-carter/", page)
-        self.assertIn("Emma writes CozyLoops", page)
-        self.assertIn(">EC<", page)
+        self.assertIn("The CozyLoops Editorial Team prepares our amigurumi patterns", page)
+        self.assertIn(">CL<", page)
         kept = {
             "slug": "chunky-ribbed-crochet-scarf-pattern",
             "title": "Chunky Ribbed Crochet Scarf Pattern",
@@ -236,7 +236,7 @@ class EditorialSeoQuality(unittest.TestCase):
     def test_author_page_lists_its_articles(self):
         author = AUTHORS_BY_CATEGORY["Amigurumi"]
         page = render_author_page(author, self.posts, "body{color:#29342d}")
-        self.assertIn("Emma Carter", page)
+        self.assertIn("CozyLoops Editorial Team — Amigurumi", page)
         self.assertIn("amigurumi patterns", page)
         self.assertIn("https://cozyloops.site/authors/emma-carter/", page)
         self.assertIn("https://cozyloops.site/posts/", page)
