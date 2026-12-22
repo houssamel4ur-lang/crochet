@@ -3,11 +3,12 @@
 Generated automatically from current static pages and the GitHub editorial catalog.
 This audit verifies technical properties; it **cannot certify** visual sharpness, pattern accuracy, copyright, or security.
 
-Articles checked: **70**. Missing generated articles: **0**.
+Articles checked: **74**. Missing generated articles: **0**.
 Articles with AI/editorial illustration provenance: **8**.
 
 | Article | Rendered images | Compact TOC | Editorial / technical findings |
 |---|---:|---|---|
+| [`back-lace-up-halter-crochet-top`](https://cozyloops.site/posts/back-lace-up-halter-crochet-top/) | 4 | yes | No automated issues found |
 | [`burgundy-granny-square-scarves`](https://cozyloops.site/posts/burgundy-granny-square-scarves/) | 3 | yes | No automated issues found |
 | [`capybara-amigurumi-free-crochet-pattern`](https://cozyloops.site/posts/capybara-amigurumi-free-crochet-pattern/) | 3 | yes | Broken internal article link |
 | [`chunky-crochet-infinity-scarf`](https://cozyloops.site/posts/chunky-crochet-infinity-scarf/) | 3 | yes | No automated issues found |
@@ -28,6 +29,7 @@ Articles with AI/editorial illustration provenance: **8**.
 | [`crochet-car-tissue-box-holder`](https://cozyloops.site/posts/crochet-car-tissue-box-holder/) | 5 | yes | Broken internal article link |
 | [`crochet-car-trash-bag`](https://cozyloops.site/posts/crochet-car-trash-bag/) | 4 | yes | Broken internal article link |
 | [`crochet-corset-tops-lace-up`](https://cozyloops.site/posts/crochet-corset-tops-lace-up/) | 3 | yes | No automated issues found |
+| [`crochet-crop-top-ideas-jeans-skirts`](https://cozyloops.site/posts/crochet-crop-top-ideas-jeans-skirts/) | 19 | yes | No automated issues found |
 | [`crochet-daisy-console-cover`](https://cozyloops.site/posts/crochet-daisy-console-cover/) | 5 | yes | Broken internal article link |
 | [`crochet-dashboard-mat`](https://cozyloops.site/posts/crochet-dashboard-mat/) | 5 | yes | Broken internal article link |
 | [`crochet-flower-car-vent-clip`](https://cozyloops.site/posts/crochet-flower-car-vent-clip/) | 4 | yes | Broken internal article link |
@@ -46,6 +48,7 @@ Articles with AI/editorial illustration provenance: **8**.
 | [`crochet-strawberry-crossbody-bag-guide`](https://cozyloops.site/posts/crochet-strawberry-crossbody-bag-guide/) | 4 | yes | Broken internal article link; Concept imagery: replace with real source photo before claiming a tested pattern; Contact-sheet crop: higher-resolution original needed |
 | [`crochet-sun-visor-cover`](https://cozyloops.site/posts/crochet-sun-visor-cover/) | 5 | yes | Broken internal article link |
 | [`crochet-top-and-skirt-sets`](https://cozyloops.site/posts/crochet-top-and-skirt-sets/) | 3 | yes | No automated issues found |
+| [`crochet-top-ideas-for-summer`](https://cozyloops.site/posts/crochet-top-ideas-for-summer/) | 19 | yes | No automated issues found |
 | [`crochet-tops-with-floral-headpieces`](https://cozyloops.site/posts/crochet-tops-with-floral-headpieces/) | 3 | yes | No automated issues found |
 | [`crochet-travel-pillow`](https://cozyloops.site/posts/crochet-travel-pillow/) | 4 | yes | Broken internal article link |
 | [`crochet-triangle-shawl-lace-kerchief`](https://cozyloops.site/posts/crochet-triangle-shawl-lace-kerchief/) | 3 | yes | No automated issues found |
@@ -63,6 +66,7 @@ Articles with AI/editorial illustration provenance: **8**.
 | [`granny-square-flower-scarves`](https://cozyloops.site/posts/granny-square-flower-scarves/) | 3 | yes | No automated issues found |
 | [`granny-stripe-crochet-scarf-pattern`](https://cozyloops.site/posts/granny-stripe-crochet-scarf-pattern/) | 3 | yes | No automated issues found |
 | [`haekelhose-victorian-vampire-spitze-schlaghose`](https://cozyloops.site/posts/haekelhose-victorian-vampire-spitze-schlaghose/) | 5 | yes | No automated issues found |
+| [`ivory-front-lace-up-crochet-summer-top`](https://cozyloops.site/posts/ivory-front-lace-up-crochet-summer-top/) | 4 | yes | No automated issues found |
 | [`lightweight-mesh-crochet-scarves`](https://cozyloops.site/posts/lightweight-mesh-crochet-scarves/) | 3 | yes | No automated issues found |
 | [`mini-cat-amigurumi-pocket-size`](https://cozyloops.site/posts/mini-cat-amigurumi-pocket-size/) | 3 | yes | No automated issues found |
 | [`mini-frog-amigurumi-crown-pattern`](https://cozyloops.site/posts/mini-frog-amigurumi-crown-pattern/) | 3 | yes | No automated issues found |
