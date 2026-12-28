@@ -4,6 +4,7 @@
 Runs in GitHub Actions, uses only Python stdlib and the public publishable key.
 It never modifies the articles database. Missing API access fails the build safely.
 """
+import csv
 import html
 import json
 import os
@@ -22,6 +23,47 @@ SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 IMAGE = re.compile(r"!\[([^\]]*)\]\((https://[^\s)]+)\)")
 BOLD = re.compile(r"\*\*(.+?)\*\*")
 LINK = re.compile(r"\[([^\]]+)\]\((https://[^\s)]+)\)")
+
+INTERNAL_LINK_HUBS = {
+    "crochet-tops": "Crochet Tops",
+    "car-accessories": "Crochet Car Accessories",
+    "amigurumi-small-projects": "Amigurumi and Small Crochet Projects",
+    "scarves-hats-winter": "Crochet Scarves, Hats and Winter Accessories",
+    "granny-square": "Granny Square Crochet Patterns",
+    "beginners": "Crochet for Beginners",
+    "gothic-pants": "Gothic Crochet Pants",
+}
+_INTERNAL_LINKS = None
+
+def load_internal_links():
+    global _INTERNAL_LINKS
+    if _INTERNAL_LINKS is None:
+        path = ROOT / "docs" / "internal-links-2026-12-28" / "internal-links-map.csv"
+        _INTERNAL_LINKS = {}
+        if path.exists():
+            with path.open(newline="", encoding="utf-8") as fh:
+                for row in csv.DictReader(fh):
+                    _INTERNAL_LINKS[row["slug"]] = row
+    return _INTERNAL_LINKS
+
+def render_internal_links(slug, articles=None):
+    row = load_internal_links().get(slug)
+    if not row:
+        return ""
+    titles = {str(a.get("slug")): str(a.get("title") or "") for a in (articles or [])}
+    hub = row["hub"]
+    items = "".join(
+        '<li><a href="%sposts/%s/">%s</a></li>' % (BASE, esc(link), esc(titles.get(link) or link.replace("-", " ").title()))
+        for link in (row.get("link1"), row.get("link2"), row.get("link3")) if link
+    )
+    return (
+        '<!-- internal-links-2026-12-28:start -->'
+        '<section class="internal-links" aria-label="Related crochet collections">'
+        '<h2>Explore Related Crochet Patterns</h2>'
+        '<p>Browse the <a href="%scategories/%s/">%s</a> collection, or try these related patterns:</p>'
+        '<ul>%s</ul></section>'
+        '<!-- internal-links-2026-12-28:end -->'
+    ) % (BASE, esc(hub), esc(INTERNAL_LINK_HUBS.get(hub, hub.replace("-", " ").title())), items)
 
 def esc(value):
     return html.escape(str(value or ""), quote=True)
@@ -623,6 +665,7 @@ def render_page(article, css, articles=None):
     category = str(article.get("category") or "Crochet Patterns")
     author = resolve_author(article)
     related_html = render_related(article, articles or [])
+    internal_links_html = render_internal_links(slug, articles or [])
     article_content, visual_note = normalize_article_content(article.get("content") or "")
     if visual_note:
         article_content = concise_editorial_illustrations(article_content)
@@ -787,7 +830,7 @@ def render_page(article, css, articles=None):
 {('<details class="article-disclosure"><summary>About this guide and its illustrations</summary><p>' + linked_text(visual_note) + '</p></details>') if visual_note and is_draft else ''}
 {original_status_html}
 {author_bio_html}
-{related_html}
+{related_html}{internal_links_html}
 <h2>Keep Creating</h2>
 <p>Explore more crochet articles and patterns at CozyLoops.</p>
 <a class="btn" href="{BASE}#articles">Browse all articles</a>
@@ -861,6 +904,7 @@ def render_categories_index(articles, css):
         f'<a class="text-link" href="{esc(category_url(category))}">View category →</a></div></article>'
         for category, items in groups.items()
     )
+    hub_cards = "".join(f'<article class="card"><h2><a href="{BASE}categories/{h}/">{esc(t)}</a></h2></article>' for h,t in INTERNAL_LINK_HUBS.items())
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -882,7 +926,7 @@ def render_categories_index(articles, css):
 <span class="eyebrow">Explore by style</span>
 <h1>Crochet Categories</h1>
 <p>{len(articles)} article(s) in {len(groups)} categories.</p>
-<div class="grid">{cards}</div>
+<div class="grid">{cards}{hub_cards}</div>
 </div></section></main>
 {_listing_footer()}
 </body>
@@ -1031,7 +1075,9 @@ def main():
     groups = grouped_categories(articles)
     (categories_root / "index.html").write_text(render_categories_index(articles, css), encoding="utf-8")
     sitemap.append((BASE + "categories/", ""))
-    live_category_slugs = set()
+    for hub in INTERNAL_LINK_HUBS:
+        sitemap.append((BASE + "categories/" + hub + "/", ""))
+    live_category_slugs = set(INTERNAL_LINK_HUBS)
     for category, items in groups.items():
         slug = category_slug(category)
         live_category_slugs.add(slug)
