@@ -49,7 +49,7 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve,ms));
               assert.equal(await page.locator('#us-privacy-settings').count(),1);
             }
             if(route === '/contact' || route === '/cookie-policy') {
-              const expectedEmail = 'houssam.el.4ur@gmail.com';
+              const expectedEmail = 'houssam.el.4ur@cozyloops.site';
               await page.waitForFunction(email => [...document.querySelectorAll('main a')]
                 .some(a => a.textContent.trim() === email), expectedEmail, {timeout:12000});
               const visibleEmail = await page.locator('main a').allTextContents();

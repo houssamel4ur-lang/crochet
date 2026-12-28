@@ -298,7 +298,7 @@ class SiteQualityTests(unittest.TestCase):
 
     def test_owner_identity_and_email_match_confirmed_details_everywhere(self):
         name = "Houssam El Ouardy"
-        email = "houssam.el.4ur@gmail.com"
+        email = "houssam.el.4ur@cozyloops.site"
         self.assertIn(name, self.home)
         self.assertNotIn(("Hous" + "sal El Ouardy"), self.home)
         generator = (ROOT / "scripts/build_seo.py").read_text(encoding="utf-8")
@@ -311,7 +311,7 @@ class SiteQualityTests(unittest.TestCase):
                 html = (ROOT / legal / "index.html").read_text(encoding="utf-8")
                 self.assertNotIn(("Hous" + "sal El Ouardy"), html)
         self.assertIn(email, (ROOT / "contact/index.html").read_text(encoding="utf-8"))
-        self.assertIn('action="https://formsubmit.co/' + email + '"',
+        self.assertIn('action="https://formsubmit.co/houssam.el.4ur@gmail.com"',
                       (ROOT / "contact/index.html").read_text(encoding="utf-8"))
         authors_data = json.loads((ROOT / "content" / "authors.json").read_text(encoding="utf-8"))
         by_category = {}
