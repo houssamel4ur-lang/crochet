@@ -391,7 +391,7 @@ class SiteQualityTests(unittest.TestCase):
             content = (ROOT / page / "index.html").read_text(encoding="utf-8")
             self.assertIn('<link rel="canonical" href="' + PUBLIC_BASE + page + '/"', content)
             if page != "sitemap":
-                self.assertIn('houssam.el.4ur@gmail.com', content)
+                self.assertIn('houssam.el.4ur@cozyloops.site', content)
         self.assertNotIn("/admin/", self.sitemap)
 
 if __name__ == "__main__":
